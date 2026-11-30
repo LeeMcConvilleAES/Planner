@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-11-30T00:46:34",
+ "generated_at": "2026-11-30T06:47:00",
  "window": [
   "2026-09-07",
   "2026-11-30"
@@ -117,7 +117,7 @@
    },
    "JP": {
     "jobs": 73,
-    "booked": 85,
+    "booked": 84,
     "charged": 5440.0,
     "invoiced": 69,
     "unpriced": 3,
@@ -489,7 +489,7 @@
    },
    "JM": {
     "jobs": 0,
-    "booked": 41,
+    "booked": 35,
     "charged": 0.0,
     "invoiced": 0,
     "unpriced": 0,
@@ -526,7 +526,7 @@
   "cancelled": 0,
   "unallocated": 6,
   "unknown_driver": {
-   "kirt seddon": 133,
+   "kirt seddon": 140,
    "wasteline": 152,
    "universal tankers": 11,
    "rob sawyer": 152,
