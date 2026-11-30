@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-11-30T09:47:07",
+ "generated_at": "2026-11-30T10:47:15",
  "window": [
   "2026-09-07",
   "2026-11-30"
@@ -487,38 +487,46 @@
     "unpriced": 0,
     "miles": 0
    },
+   "JM": {
+    "jobs": 0,
+    "booked": 1,
+    "charged": 0.0,
+    "invoiced": 0,
+    "unpriced": 0,
+    "miles": 0
+   },
    "JP": {
-    "jobs": 4,
+    "jobs": 6,
     "booked": 78,
     "charged": 55.0,
     "invoiced": 1,
-    "unpriced": 3,
-    "miles": 72.0
+    "unpriced": 5,
+    "miles": 108.0
    },
    "SB": {
-    "jobs": 2,
+    "jobs": 4,
     "booked": 66,
     "charged": 125.0,
     "invoiced": 2,
-    "unpriced": 0,
-    "miles": 77.0
+    "unpriced": 2,
+    "miles": 165.0
    },
    "SE": {
-    "jobs": 6,
-    "booked": 56,
+    "jobs": 7,
+    "booked": 55,
     "charged": 115.0,
     "invoiced": 5,
-    "unpriced": 1,
-    "miles": 239.0
+    "unpriced": 2,
+    "miles": 270.0
    }
   }
  },
  "skipped": {
-  "transport_or_stack": 728,
+  "transport_or_stack": 732,
   "cancelled": 0,
   "unallocated": 6,
   "unknown_driver": {
-   "kirt seddon": 188,
+   "kirt seddon": 187,
    "wasteline": 152,
    "universal tankers": 11,
    "rob sawyer": 152,
