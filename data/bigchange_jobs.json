@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-11-30T07:19:17",
+ "generated_at": "2026-11-30T07:25:27",
  "window": [
   "2026-08-02",
   "2027-03-25"
@@ -15027,7 +15027,7 @@
       "bigchange_id": 205278265,
       "ref": "AES/65914",
       "desc": "20ft",
-      "status": "booked",
+      "status": "live",
       "type": "0-15m Hiab Collection",
       "price": 190.0,
       "est_price": null,
@@ -15037,7 +15037,7 @@
     ],
     "notes": "collection of a 2+1 / collection of 20ft canteen",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      205278165,
      205278265
