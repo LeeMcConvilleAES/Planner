@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-11-30T09:32:15",
+ "generated_at": "2026-11-30T09:34:25",
  "window": [
   "2026-08-02",
   "2027-03-25"
@@ -17073,7 +17073,8 @@
     "address": "Quarry Road, Huddersfield, HD1 4NG",
     "order_number": "01-003719",
     "units": {
-     "20ft": 1
+     "20ft": 1,
+     "mobile welfare": 1
     },
     "loads": [
      {
@@ -17086,16 +17087,29 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 265.0
+     },
+     {
+      "bigchange_id": 206024221,
+      "ref": "AES/66867",
+      "desc": "mobile welfare",
+      "status": "booked",
+      "type": "7.5t Transport Delivery",
+      "price": 100.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 100.0
      }
     ],
-    "notes": "DELIVERY OF 20FT STORE",
+    "notes": "DELIVERY OF 20FT STORE / DELIVERY OF 24FT TOWABLE",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
-     206023988
+     206023988,
+     206024221
     ],
     "refs": [
-     "AES/66866"
+     "AES/66866",
+     "AES/66867"
     ],
     "pc_key": "HD14NG",
     "miles": 35
