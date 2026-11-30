@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-11-30T13:50:42",
+ "generated_at": "2026-11-30T13:52:51",
  "window": [
   "2026-08-02",
   "2027-03-25"
@@ -15065,7 +15065,7 @@
       "bigchange_id": 206009826,
       "ref": "AES/66599",
       "desc": "Solar Loo",
-      "status": "booked",
+      "status": "live",
       "type": "0-15m Hiab Collection",
       "price": 190.0,
       "est_price": null,
@@ -15075,7 +15075,7 @@
     ],
     "notes": "collection of a solar loo",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206009826
     ],
