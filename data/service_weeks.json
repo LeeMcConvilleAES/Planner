@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-11-30T15:47:38",
+ "generated_at": "2026-11-30T16:47:56",
  "window": [
   "2026-09-07",
   "2026-11-30"
@@ -513,7 +513,7 @@
    },
    "SE": {
     "jobs": 12,
-    "booked": 54,
+    "booked": 55,
     "charged": 390.0,
     "invoiced": 12,
     "unpriced": 0,
@@ -522,7 +522,7 @@
   }
  },
  "skipped": {
-  "transport_or_stack": 734,
+  "transport_or_stack": 735,
   "cancelled": 0,
   "unallocated": 6,
   "unknown_driver": {
