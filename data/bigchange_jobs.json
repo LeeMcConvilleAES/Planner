@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-11-30T14:23:51",
+ "generated_at": "2026-11-30T14:40:18",
  "window": [
   "2026-08-02",
   "2027-03-25"
@@ -16464,6 +16464,42 @@
     ],
     "pc_key": "M314LW",
     "miles": 16
+   },
+   {
+    "id": "bc-206072950",
+    "type": "Fuel Delivery",
+    "col": "fuel",
+    "customer": "CBG CONSTRUCTION",
+    "postcode": "M3 6WP",
+    "address": "THE ROYAL WILTON PLACE SALFORD, Salford, M3 6WP",
+    "order_number": "01-003727",
+    "units": {
+     "56ltrs fuel delivery": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206072950,
+      "ref": "AES/66882",
+      "desc": "56ltrs fuel delivery",
+      "status": "booked",
+      "type": "Fuel Delivery",
+      "price": 109.2,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 109.2
+     }
+    ],
+    "notes": "56ltrs fuel delivery",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206072950
+    ],
+    "refs": [
+     "AES/66882"
+    ],
+    "pc_key": "M36WP",
+    "miles": 11
    },
    {
     "id": "bc-205912642",
