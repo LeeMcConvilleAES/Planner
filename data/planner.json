@@ -22,11 +22,6 @@
    "reg": "FJ74 YYD"
   },
   {
-   "ini": "SL",
-   "name": "Ste Longworth",
-   "reg": "MV75 BXZ"
-  },
-  {
    "ini": "DB",
    "name": "Danny Ball",
    "reg": "J25 AES"
@@ -41,6 +36,11 @@
    "name": "Sub-Contractor",
    "reg": "",
    "sub": true
+  },
+  {
+   "ini": "PA",
+   "name": "Paul Atkinson",
+   "reg": "MV75 BXZ"
   }
  ],
  "vehicles": [
@@ -64,7 +64,7 @@
   },
   {
    "reg": "MV75 BXZ",
-   "driver": "SL",
+   "driver": "PA",
    "bed_ft": 32,
    "note": ""
   },
@@ -77,6 +77,36 @@
   {
    "reg": "PN25 FKS",
    "driver": "AU",
+   "bed_ft": 32,
+   "note": ""
+  },
+  {
+   "reg": "PN25 FKT",
+   "driver": "",
+   "bed_ft": 32,
+   "note": "Service tanker"
+  },
+  {
+   "reg": "PN21 JRO",
+   "driver": "",
+   "bed_ft": 32,
+   "note": "Service wagon"
+  },
+  {
+   "reg": "PJ70 ZFY",
+   "driver": "",
+   "bed_ft": 32,
+   "note": "Service wagon"
+  },
+  {
+   "reg": "C 641894",
+   "driver": "",
+   "bed_ft": 32,
+   "note": ""
+  },
+  {
+   "reg": "LL21 JWP",
+   "driver": "",
    "bed_ft": 32,
    "note": ""
   }
@@ -3694,6 +3724,11 @@
   }
  },
  "dismissed_matches": [],
+ "movement_orders": {
+  "bc-205639921": {
+   "done_on": "2026-12-01"
+  }
+ },
  "card_notes": {
   "bc-200296895": "enquiry: BOSS UNIT",
   "bc-200288866": "Not in Big Change. / enquiry: 10FT STORE",
@@ -3758,6 +3793,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-01T08:44:33+00:00",
+ "updated_at": "2026-12-01T12:01:55+00:00",
  "updated_by": "office"
 }
