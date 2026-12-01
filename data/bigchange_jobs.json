@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T11:01:25",
+ "generated_at": "2026-12-01T11:46:48",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15540,7 +15540,7 @@
       "bigchange_id": 205446920,
       "ref": "AES/66038",
       "desc": "Solar Loo",
-      "status": "booked",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -15550,7 +15550,7 @@
     ],
     "notes": "collection of solar loo",
     "destack": "",
-    "status": "booked",
+    "status": "complete",
     "bigchange_ids": [
      205446920
     ],
