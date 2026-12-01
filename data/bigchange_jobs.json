@@ -1,10 +1,10 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-11-30T19:00:56",
+ "generated_at": "2026-12-01T00:00:11",
  "window": [
-  "2026-08-02",
-  "2027-03-25"
+  "2026-08-03",
+  "2027-03-26"
  ],
  "jobs": {
   "2026-09-12": [
@@ -13491,6 +13491,7 @@
     "refs": [
      "AES/65745"
     ],
+    "archived": true,
     "pc_key": "M281BD",
     "miles": 4
    },
@@ -13541,6 +13542,7 @@
      "AES/65295",
      "AES/65296"
     ],
+    "archived": true,
     "pc_key": "PR23XL",
     "miles": 29
    },
@@ -13577,6 +13579,7 @@
     "refs": [
      "AES/65392"
     ],
+    "archived": true,
     "pc_key": "L80WN",
     "miles": 27
    },
@@ -13613,6 +13616,7 @@
     "refs": [
      "AES/65402"
     ],
+    "archived": true,
     "pc_key": "L80WN",
     "miles": 27
    },
@@ -13649,6 +13653,7 @@
     "refs": [
      "AES/65403"
     ],
+    "archived": true,
     "pc_key": "L80WN",
     "miles": 27
    },
@@ -13698,6 +13703,7 @@
      "AES/64810",
      "AES/64811"
     ],
+    "archived": true,
     "pc_key": "LL130TS",
     "miles": 55
    },
@@ -13734,6 +13740,7 @@
     "refs": [
      "AES/65794"
     ],
+    "archived": true,
     "pc_key": "M416QB",
     "miles": 11
    }
@@ -13808,6 +13815,7 @@
     "refs": [
      "AES/65308"
     ],
+    "archived": true,
     "pc_key": "WN74PG",
     "miles": 4
    },
@@ -14052,6 +14060,7 @@
      "AES/65310",
      "AES/65311"
     ],
+    "archived": true,
     "pc_key": "WN60PY",
     "miles": 14
    },
