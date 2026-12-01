@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T07:47:56",
+ "generated_at": "2026-12-01T07:49:58",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15300,7 +15300,7 @@
       "bigchange_id": 205043346,
       "ref": "AES/65665",
       "desc": "20ft",
-      "status": "live",
+      "status": "complete",
       "type": "0-15m Hiab Delivery",
       "price": 190.0,
       "est_price": null,
@@ -15310,7 +15310,7 @@
     ],
     "notes": "delivery 24ft office / delivery 20ft store",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205043063,
      205043346
@@ -15372,7 +15372,7 @@
       "bigchange_id": 206009606,
       "ref": "",
       "desc": "chemical tolet",
-      "status": "live",
+      "status": "complete",
       "type": "Toilet Delivery",
       "price": 15.0,
       "est_price": null,
@@ -15382,7 +15382,7 @@
     ],
     "notes": "DELIVERY OF CHEMICAL TOLET",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      206009606
     ],
