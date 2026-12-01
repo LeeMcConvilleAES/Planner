@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T14:43:37",
+ "generated_at": "2026-12-01T14:45:41",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15487,7 +15487,7 @@
       "bigchange_id": 206209934,
       "ref": "AES/66981",
       "desc": "32ft",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -15497,7 +15497,7 @@
     ],
     "notes": "32FT CABIN / COLLECTION OF 32FT UNIT",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      206209670,
      206209934
@@ -17059,7 +17059,7 @@
     "address": "Lune Walk, Droylsden, M43 6DF",
     "order_number": "01-003742",
     "units": {
-     "20ft": 3
+     "20ft": 4
     },
     "loads": [
      {
@@ -17094,6 +17094,17 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 220.0
+     },
+     {
+      "bigchange_id": 206222214,
+      "ref": "AES/66991",
+      "desc": "20ft",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
      }
     ],
     "notes": "delivery of 20ft store",
@@ -17102,12 +17113,14 @@
     "bigchange_ids": [
      206221871,
      206221976,
-     206222078
+     206222078,
+     206222214
     ],
     "refs": [
      "AES/66988",
      "AES/66989",
-     "AES/66990"
+     "AES/66990",
+     "AES/66991"
     ],
     "pc_key": "M436DF",
     "miles": 22
