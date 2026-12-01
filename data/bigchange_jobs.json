@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T09:17:03",
+ "generated_at": "2026-12-01T09:39:44",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15478,7 +15478,7 @@
       "bigchange_id": 204839737,
       "ref": "AES/65570",
       "desc": "3+1 toilet",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -15489,7 +15489,7 @@
       "bigchange_id": 204839849,
       "ref": "AES/65571",
       "desc": "10ft store",
-      "status": "booked",
+      "status": "live",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
