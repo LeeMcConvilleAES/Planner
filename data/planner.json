@@ -3299,12 +3299,6 @@
    "to": "2026-12-07"
   },
   {
-   "id": "h-1795509399303",
-   "driver": "DF",
-   "from": "2026-12-10",
-   "to": "2026-12-10"
-  },
-  {
    "id": "h-1795509406186",
    "driver": "DF",
    "from": "2026-12-11",
@@ -3770,6 +3764,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-01T08:15:02+00:00",
+ "updated_at": "2026-12-01T08:44:27+00:00",
  "updated_by": "office"
 }
