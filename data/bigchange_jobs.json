@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T13:48:04",
+ "generated_at": "2026-12-01T13:56:18",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15839,6 +15839,42 @@
     ],
     "pc_key": "M36WP",
     "miles": 11
+   },
+   {
+    "id": "bc-206214605",
+    "type": "Collection",
+    "col": "col",
+    "customer": "GreanPower Rentals",
+    "postcode": "LL15 1LY",
+    "address": "Gunn JCB Ruthin L\u00f4n Parcwr Celtic Works, Ruthin, LL15 1LY",
+    "order_number": "ANDY GREANS",
+    "units": {
+     "Generator": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206214605,
+      "ref": "AES/66985",
+      "desc": "Generator",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": 300.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 300.0
+     }
+    ],
+    "notes": "COLLECTION OF A GENERATOR JCB RUTHIN",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206214605
+    ],
+    "refs": [
+     "AES/66985"
+    ],
+    "pc_key": "LL151LY",
+    "miles": 58
    },
    {
     "id": "bc-205641850",
