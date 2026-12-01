@@ -357,6 +357,10 @@ html,body{height:100%;overflow:auto}
 .form .go{grid-column:1 / -1;padding:9px 12px;background:#0d823b;color:#fff;font-size:13px;font-weight:800;text-align:center}
 .form .go:hover{background:#0a6a30}
 .form .go[disabled]{opacity:.5;cursor:not-allowed}
+.moline{display:flex;align-items:center;gap:5px;font-size:9px;font-weight:800;letter-spacing:.08em;margin:3px 0 1px;padding:2px 4px;cursor:pointer}
+.moline.no{background:#fbe3e1;color:#c0261a}
+.moline.ok{background:#dcf2e3;color:#0a6a30}
+.mobox{display:inline-flex;align-items:center;justify-content:center;width:11px;height:11px;border:1.5px solid currentColor;background:#fff;font-size:10px;line-height:1}
 </style>
 </head>
 <body>
@@ -425,6 +429,7 @@ function build(args){
   DROPPED = Object.keys(runs).filter(function(bid){ return !seen[bid]; }).map(function(bid){ return { bid:bid, entry:runs[bid] }; });
   S.caps = (P.capacity || []).slice();
   S.hols = (P.holidays || []).map(function(h){ return { id:h.id, drv:h.driver, from:h.from, to:h.to }; });
+  S.mo = Object.assign({}, P.movement_orders || {});
   S.vehs = (P.vehicle_bookings || []).map(function(v){ return { id:v.id, reg:v.reg, type:v.type, drv:v.driver || '', from:v.from, to:v.to }; });
   S.runStart = Object.assign({}, P.run_starts || {});
   S.mode = args.can_edit ? 'team' : 'ro'; if (args.can_edit) S.pwOpen = false;
@@ -456,7 +461,7 @@ function plannerOut(){
     capacity:S.caps.slice().sort(), holidays:S.hols.map(function(h){ return { id:h.id, driver:h.drv, from:h.from, to:h.to }; }),
     vehicle_bookings:S.vehs.map(function(v){ return { id:v.id, reg:v.reg, type:v.type, driver:v.drv || '', from:v.from, to:v.to }; }),
     enquiries:P.enquiries || [], conversions:P.conversions || {}, dismissed_matches:P.dismissed_matches || [],
-    card_notes:P.card_notes || {}, card_order:P.card_order || {}, migration:P.migration || null };
+    movement_orders:S.mo || {}, card_notes:P.card_notes || {}, card_order:P.card_order || {}, migration:P.migration || null };
 }
 function commit(what){
   if (!ARGS || !ARGS.can_edit) return;
@@ -626,6 +631,11 @@ function reorderCard(id, lane, beforeId){
   var at = beforeId ? ids.indexOf(beforeId) : -1; if (at < 0) ids.push(id); else ids.splice(at, 0, id);
   P.card_order = P.card_order || {}; P.card_order[lane] = ids; return true;
 }
+/* V5.3: 32ft jobs carry a movement order tick (Lee, 25/11/2026), saved in planner.json movement_orders by card id */
+function is32(j){ return j.status !== 'e' && j.loads.some(function(l){ return /\b32\s*(ft|foot|feet|')/i.test(String(l.desc || '')); }); }
+function moDone(j){ return !!(S.mo && S.mo[j.id]); }
+function moLine(j){ if (!is32(j)) return ''; var d = moDone(j);
+  return '<div class="moline ' + (d ? 'ok' : 'no') + '"' + (isTeam() ? ' data-act="toggleMO" data-v="' + esc(j.id) + '" title="Click to mark the movement order ' + (d ? 'not done' : 'done') + '"' : ' title="Team Edit to change"') + '><span class="mobox">' + (d ? '&#10003;' : '') + '</span>MOVEMENT ORDER ' + (d ? 'DONE' : 'NOT DONE') + '</div>'; }
 function jobCard(j){
   var loads = j.loads.map(function(l){
     var c = codeOf(l), lg = legacyOf(l);
@@ -635,7 +645,7 @@ function jobCard(j){
   var po = j.customerPo ? '<span>PO ' + esc(j.customerPo) + '</span>' : '<span class="tag t-nopo">NO PO</span>';
   return '<div class="card ' + kind(j) + (j.customerPo ? '' : ' nopo') + '"' + (isTeam() ? ' draggable="true"' : '') + ' data-card="' + esc(j.id) + '" data-act="openJob" data-v="' + esc(j.key) + '" title="' + (j.status === 'e' ? 'Click To Edit This Enquiry' : 'Click To View') + '">' +
     '<div class="tags">' + tagSet(j) + '</div>' +
-    '<div class="cust">' + esc(j.customer) + '</div>' + loads +
+    '<div class="cust">' + esc(j.customer) + '</div>' + loads + moLine(j) +
     '<div class="post">' + esc(j.postcode) + '</div>' +
     (j.status === 'e' ? '' : '<div class="ref"><span>JOB ' + esc(j.ref) + '</span></div><div class="ref">' + po + '</div>') +
 
@@ -1057,7 +1067,7 @@ function renderView(){
     '<div class="vrows">' +
       row('POSTCODE', esc(j.postcode)) + row('ORDER NUMBER', j.customerPo ? esc(j.customerPo) : '<span class="tag t-nopo">NO PO</span>') +
       row('STATUS', esc(j.state) + (j.converted ? ', converted from the enquiry for ' + esc(j.converted.enquiry_customer || '') : '')) +
-      row('NOTES', esc(j.notes)) + row('STACKING', esc(j.destack)) +
+      row('NOTES', esc(j.notes)) + row('STACKING', esc(j.destack)) + (is32(j) ? row('MOVEMENT ORDER', moLine(j)) : '') +
       '<div class="k">LOADS</div><div><table><tr><th>#</th><th>UNIT</th><th>AES JOB</th><th>RUN</th><th>STATE</th></tr>' + rows + '</table></div>' +
       (j.status === 'e' ? row('EDITING', isTeam() ? 'Close and click the card again to edit.' : 'Unlock Team Edit to edit or delete this enquiry.') : row('FROM BIG CHANGE', canSet ? 'Pick a driver and run number to plan a load from here. It goes straight onto that run in the day view, deliveries ahead of collections.' : 'This card is read only here: change the job in Big Change and it updates within two minutes.')) +
       (S.warn && canSet ? row('', '<span class="warnline">' + esc(S.warn) + '</span>') : '') +
@@ -1077,7 +1087,7 @@ function renderVh(){
   var vehs = vehsWk.slice().sort(byFrom).map(function(x){ var r = res(x.drv);
     return '<div class="row v"><span class="bigplate">' + esc(x.reg) + '</span><span class="vtype" style="background:' + (typeBg[x.type] || '#201e1d') + '">' + esc(vtLabel(x.type)).toUpperCase() + '</span><span style="font-size:13px;font-weight:600;color:' + (r ? '#201e1d' : '#9b9797') + '">' + (r ? esc(r.name) : 'No driver affected') + '</span><span class="rg">' + fRange(x.from, x.to) + '</span><button class="x" data-act="rmVeh" data-v="' + x.id + '" aria-label="Remove vehicle booking">×</button></div>'; }).join('');
     var opts = function(sel, none){ return (none ? '<option value="">None</option>' : '') + resNames().map(function(r){ return '<option value="' + r.ini + '"' + (r.ini === sel ? ' selected' : '') + '>' + esc(r.name) + '</option>'; }).join(''); };
-  var types = ['MOT','PMI','SERVICE'].map(function(t){ return '<option value="' + t + '"' + (t === v.type ? ' selected' : '') + '>' + vtLabel(t) + '</option>'; }).join('');
+  var types = ['MOT','PMI','SERVICE','TEST'].map(function(t){ return '<option value="' + t + '"' + (t === v.type ? ' selected' : '') + '>' + vtLabel(t) + '</option>'; }).join('');
   var reg = VEHICLES.map(function(x){ var r = res(x.driver); return '<span><span class="plate">' + x.reg + '</span>' + (r ? esc(r.name) : esc(x.note || 'No regular driver')) + '</span>'; }).join('');
   var known = VEHICLES.filter(function(x){ return x.reg === v.reg.trim(); })[0];
   return '<div class="ov" data-act="closeBg"><div class="panel vh" role="dialog" aria-label="Driver holidays and vehicle bookings">' +
@@ -1154,6 +1164,7 @@ document.addEventListener('click', function(e){
   else if (act === 'poolToggle') S.poolOpen = !S.poolOpen;
   else if (act === 'rmHol') { S.hols = S.hols.filter(function(x){ return String(x.id) !== v; }); dirty = 'removed holiday'; }
   else if (act === 'rmVeh') { S.vehs = S.vehs.filter(function(x){ return String(x.id) !== v; }); dirty = 'removed vehicle booking'; }
+  else if (act === 'toggleMO') { if (!isTeam()) return; if (S.mo[v]) delete S.mo[v]; else S.mo[v] = { done_on:TODAY }; dirty = (S.mo[v] ? 'movement order done' : 'movement order not done'); }
   else if (act === 'addHol') { S.hols.push({ id:'h-' + Date.now(), drv:S.holDraft.drv, from:S.holDraft.from, to:S.holDraft.to }); dirty = 'added holiday'; }
   else if (act === 'addVeh') { if (!S.vehDraft.reg.trim()) return; dirty = 'added vehicle booking'; S.vehs.push({ id:'v-' + Date.now(), reg:S.vehDraft.reg.trim(), type:S.vehDraft.type, drv:S.vehDraft.drv, from:S.vehDraft.from, to:S.vehDraft.to }); S.vehDraft.reg = ''; S.vehDraft.drv = ''; }
   else return;

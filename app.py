@@ -1,5 +1,17 @@
 """AES Transport Planner
-Version 5.2
+Version 5.3
+
+5.3: Lee's changes of 25/11/2026.
+  * Every job with a 32ft unit shows MOVEMENT ORDER DONE / NOT DONE on its
+    card and in the job view; in Team Edit a click ticks or unticks it.
+    Saved in planner.json under movement_orders (card id: the day ticked).
+  * Vehicles PN25 FKT, PN21 JRO, PJ70 ZFY, C 641894 and LL21 JWP added to
+    the planner's vehicle list, so they can be booked in for MOT, PMI,
+    Service or Test (Test is back as a booking type, as Lee asked for it).
+  * Steve Longworth (SL) has left: off the driver list. Paul Atkinson (PA)
+    added and given SL's wagon, MV75 BXZ. Done by apply_roster on every
+    load, so it is in place before anyone saves, and saved with the next
+    change. Runs already planned for SL stay in planner.json untouched.
 
 5.2: the holiday form's name list also offers Steve Ennion, Steven Bond,
 Jeff Matthews and Kirt Seddon (Nathan, 11/11/2026). They are service staff,
@@ -211,7 +223,7 @@ import requests
 import streamlit as st
 import streamlit.components.v1 as components
 
-VERSION = "5.2"
+VERSION = "5.3"
 HERE = Path(__file__).resolve().parent
 FEED_PATH = "data/bigchange_jobs.json"
 PLANNER_PATH = "data/planner.json"
@@ -252,6 +264,42 @@ def now_uk():
         return datetime.now(ZoneInfo("Europe/London"))
     except Exception:                                            # noqa: BLE001
         return datetime.now()
+
+
+ROSTER_ADD_VEHICLES = [   # 5.3, Lee 25/11/2026: service wagons and plant to book in for MOT, PMI, Service or Test
+    {"reg": "PN25 FKT", "driver": "", "bed_ft": 32, "note": "Service tanker"},
+    {"reg": "PN21 JRO", "driver": "", "bed_ft": 32, "note": "Service wagon"},
+    {"reg": "PJ70 ZFY", "driver": "", "bed_ft": 32, "note": "Service wagon"},
+    {"reg": "C 641894", "driver": "", "bed_ft": 32, "note": ""},
+    {"reg": "LL21 JWP", "driver": "", "bed_ft": 32, "note": ""},
+]
+ROSTER_LEFT = {"SL"}                                             # Steve Longworth left, 25/11/2026
+ROSTER_NEW = [{"ini": "PA", "name": "Paul Atkinson", "takes_from": "SL"}]
+
+
+def apply_roster(planner):
+    """Lee's roster changes, applied to a copy on every load (idempotent)."""
+    try:
+        p = json.loads(json.dumps(planner))
+        res = p.get("resources") or []
+        old = {r.get("ini"): r for r in res}
+        for n in ROSTER_NEW:
+            if n["ini"] not in old:
+                reg = (old.get(n["takes_from"]) or {}).get("reg", "")
+                res.append({"ini": n["ini"], "name": n["name"], "reg": reg})
+        p["resources"] = [r for r in res if r.get("ini") not in ROSTER_LEFT]
+        veh = p.get("vehicles") or []
+        for v in veh:
+            if v.get("driver") in ROSTER_LEFT:
+                v["driver"] = next((n["ini"] for n in ROSTER_NEW if n["takes_from"] == v["driver"]), "")
+        have = {str(v.get("reg", "")).replace(" ", "").upper() for v in veh}
+        for v in ROSTER_ADD_VEHICLES:
+            if v["reg"].replace(" ", "").upper() not in have:
+                veh.append(dict(v))
+        p["vehicles"] = veh
+        return p
+    except Exception:                                            # noqa: BLE001
+        return planner
 
 
 def empty_planner():
@@ -627,6 +675,7 @@ if ss["md_unlocked"]:
         service_study = None
 if load_error:
     st.error(f"Could not read the planner data: {load_error}. Showing the last copy this browser had; nothing will be saved until it clears.")
+planner = apply_roster(planner)
 ss["planner_cache"] = planner
 
 notice, notice_kind = "", "info"
