@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T09:39:44",
+ "generated_at": "2026-12-01T09:41:50",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15338,7 +15338,7 @@
       "bigchange_id": 206064834,
       "ref": "",
       "desc": "chemical toilet",
-      "status": "booked",
+      "status": "live",
       "type": "Toilet Delivery",
       "price": 20.0,
       "est_price": null,
@@ -15348,7 +15348,7 @@
     ],
     "notes": "delivery of chemical toilet",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206064834
     ],
@@ -15489,7 +15489,7 @@
       "bigchange_id": 204839849,
       "ref": "AES/65571",
       "desc": "10ft store",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
