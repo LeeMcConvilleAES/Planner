@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T16:03:53",
+ "generated_at": "2026-12-01T19:00:05",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -9956,10 +9956,10 @@
       "desc": "20ft site move pr5-bb2",
       "status": "complete",
       "type": "Site Move / Exchange",
-      "price": 220.0,
+      "price": 200.0,
       "est_price": null,
       "price_source": "invoice",
-      "last_price": 220.0
+      "last_price": 200.0
      },
      {
       "bigchange_id": 202557331,
@@ -9967,10 +9967,10 @@
       "desc": "20ft site move pr5-bb2",
       "status": "complete",
       "type": "Site Move / Exchange",
-      "price": 220.0,
+      "price": 200.0,
       "est_price": null,
       "price_source": "invoice",
-      "last_price": 220.0
+      "last_price": 200.0
      }
     ],
     "notes": "20ft SITE MOVE PR5-BB2",
@@ -10334,7 +10334,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 365.0,
       "est_price": null,
-      "price_source": "invoice",
+      "price_source": "job",
       "last_price": 365.0
      },
      {
@@ -10356,7 +10356,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
-      "price_source": "invoice",
+      "price_source": "job",
       "last_price": 265.0
      }
     ],
