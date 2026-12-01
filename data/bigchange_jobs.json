@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T09:08:44",
+ "generated_at": "2026-12-01T09:17:03",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15500,7 +15500,7 @@
       "bigchange_id": 204840020,
       "ref": "AES/65572",
       "desc": "20ft",
-      "status": "booked",
+      "status": "live",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -15661,7 +15661,7 @@
       "bigchange_id": 205915659,
       "ref": "AES/66391",
       "desc": "10ft store",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -15671,7 +15671,7 @@
     ],
     "notes": "collection of 10ft store",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205915659
     ],
