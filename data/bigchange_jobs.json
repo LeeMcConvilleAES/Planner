@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T09:41:50",
+ "generated_at": "2026-12-01T09:50:15",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15293,7 +15293,7 @@
       "type": "0-15m Hiab Delivery",
       "price": 190.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 190.0
      },
      {
@@ -15304,7 +15304,7 @@
       "type": "0-15m Hiab Delivery",
       "price": 190.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 190.0
      }
     ],
@@ -15376,7 +15376,7 @@
       "type": "Toilet Delivery",
       "price": 15.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 15.0
      }
     ],
@@ -15410,7 +15410,7 @@
       "type": "Toilet Delivery",
       "price": 20.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 20.0
      }
     ],
@@ -15482,7 +15482,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 265.0
      },
      {
@@ -15576,7 +15576,7 @@
       "bigchange_id": 204991716,
       "ref": "AES/65657",
       "desc": "20ft",
-      "status": "live",
+      "status": "complete",
       "type": "0-15m Hiab Collection",
       "price": 190.0,
       "est_price": null,
@@ -15597,7 +15597,7 @@
     ],
     "notes": "collection of 20ft store",
     "destack": "",
-    "status": "live",
+    "status": "booked",
     "bigchange_ids": [
      204991716,
      204991803
@@ -15665,7 +15665,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 265.0
      }
     ],
