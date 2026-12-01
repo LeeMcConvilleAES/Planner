@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T08:14:27",
+ "generated_at": "2026-12-01T08:41:11",
  "window": [
   "2026-08-03",
   "2027-03-26"
@@ -15478,7 +15478,7 @@
       "bigchange_id": 204839737,
       "ref": "AES/65570",
       "desc": "3+1 toilet",
-      "status": "booked",
+      "status": "live",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -15510,7 +15510,7 @@
     ],
     "notes": "collection of 3+1 tank and steps / collection of 10ft store / collection of 20ft store",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      204839737,
      204839849,
