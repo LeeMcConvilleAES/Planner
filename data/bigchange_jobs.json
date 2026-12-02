@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T09:38:24",
+ "generated_at": "2026-12-02T09:40:31",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -15936,7 +15936,7 @@
       "bigchange_id": 204954136,
       "ref": "AES/65634",
       "desc": "32ft",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 372.0,
       "est_price": null,
@@ -15968,7 +15968,7 @@
     ],
     "notes": "collection of 32ft shower / collection of 32ft dry room / collection of 24ft canteen",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      204954136,
      204954199,
