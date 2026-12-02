@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T15:49:37",
+ "generated_at": "2026-12-02T16:29:14",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -15831,7 +15831,7 @@
       "type": "0-15m Hiab Collection",
       "price": 190.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 190.0
      }
     ],
