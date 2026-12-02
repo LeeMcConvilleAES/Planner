@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T12:05:44",
+ "generated_at": "2026-12-02T12:07:53",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -16034,7 +16034,7 @@
       "bigchange_id": 204953608,
       "ref": "AES/65633",
       "desc": "mobile welfare",
-      "status": "live",
+      "status": "complete",
       "type": "7.5t Transport Collection",
       "price": 100.0,
       "est_price": null,
@@ -16044,7 +16044,7 @@
     ],
     "notes": "collection of 24ft boss unit",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      204953608
     ],
