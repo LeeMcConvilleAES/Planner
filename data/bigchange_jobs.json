@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T15:39:19",
+ "generated_at": "2026-12-02T15:47:35",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -15795,7 +15795,7 @@
       "type": "0-15m Hiab Collection",
       "price": 195.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 195.0
      }
     ],
@@ -15939,7 +15939,7 @@
       "type": "0-25miles Hiab Collection",
       "price": 225.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 225.0
      }
     ],
@@ -16038,7 +16038,7 @@
       "type": "7.5t Transport Collection",
       "price": 100.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 100.0
      }
     ],
@@ -16110,7 +16110,7 @@
       "type": "0-15m Hiab Collection",
       "price": 190.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 190.0
      }
     ],
@@ -17554,7 +17554,7 @@
     "address": "0219 Oxford Place, Manchester, M14 5RR",
     "order_number": "01-003236",
     "units": {
-     "24ft": 1,
+     "24ft": 2,
      "2+1 toilet": 1
     },
     "loads": [
@@ -17579,18 +17579,31 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 190.0
+     },
+     {
+      "bigchange_id": 206339553,
+      "ref": "AES/67055",
+      "desc": "24ft",
+      "status": "booked",
+      "type": "0-15m Hiab Delivery",
+      "price": 190.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 190.0
      }
     ],
-    "notes": "del 24ft / del 2+1 , HT, steps, IBC",
+    "notes": "del 24ft / del 2+1 , HT, steps, IBC / delivery of 24ft unit",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
      201210511,
-     201210909
+     201210909,
+     206339553
     ],
     "refs": [
      "AES/61454",
-     "AES/61457"
+     "AES/61457",
+     "AES/67055"
     ],
     "pc_key": "M145RR",
     "miles": 14
