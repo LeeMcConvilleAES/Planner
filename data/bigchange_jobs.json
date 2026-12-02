@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T11:42:50",
+ "generated_at": "2026-12-02T11:55:22",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -16070,7 +16070,7 @@
       "bigchange_id": 205853001,
       "ref": "AES/66348",
       "desc": "10ft store",
-      "status": "booked",
+      "status": "live",
       "type": "0-15m Hiab Collection",
       "price": 190.0,
       "est_price": null,
@@ -16080,7 +16080,7 @@
     ],
     "notes": "collection of 10ft store",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      205853001
     ],
@@ -16579,7 +16579,7 @@
       "bigchange_id": 206029475,
       "ref": "AES/66871",
       "desc": "20ft",
-      "status": "booked",
+      "status": "live",
       "type": "0-15m Hiab Collection",
       "price": 190.0,
       "est_price": null,
@@ -16589,7 +16589,7 @@
     ],
     "notes": "collection of 20ft store   8046 / COLLECTION OF 20FT STORE 8065",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206029282,
      206029475
