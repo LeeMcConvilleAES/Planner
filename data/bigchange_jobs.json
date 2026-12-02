@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T09:40:31",
+ "generated_at": "2026-12-02T11:42:50",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -15863,7 +15863,7 @@
       "bigchange_id": 206214605,
       "ref": "AES/66985",
       "desc": "Generator",
-      "status": "live",
+      "status": "complete",
       "type": "Hiab Collection",
       "price": 300.0,
       "est_price": null,
@@ -15873,7 +15873,7 @@
     ],
     "notes": "COLLECTION OF A GENERATOR JCB RUTHIN",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      206214605
     ],
