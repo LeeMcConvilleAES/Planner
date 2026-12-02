@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T12:16:01",
+ "generated_at": "2026-12-02T12:46:50",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -15867,7 +15867,7 @@
       "type": "Hiab Collection",
       "price": 300.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 300.0
      }
     ],
@@ -15940,7 +15940,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 372.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 372.0
      },
      {
@@ -16038,7 +16038,7 @@
       "type": "7.5t Transport Collection",
       "price": 100.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 100.0
      }
     ],
