@@ -1,10 +1,10 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-01T19:00:05",
+ "generated_at": "2026-12-02T09:20:42",
  "window": [
-  "2026-08-03",
-  "2027-03-26"
+  "2026-08-04",
+  "2027-03-27"
  ],
  "jobs": {
   "2026-09-12": [
@@ -13779,6 +13779,7 @@
     "refs": [
      "AES/65800"
     ],
+    "archived": true,
     "pc_key": "CW25NL",
     "miles": 42
    },
@@ -13852,6 +13853,7 @@
     "refs": [
      "AES/65796"
     ],
+    "archived": true,
     "pc_key": "CW14QR",
     "miles": 36
    },
@@ -13888,6 +13890,7 @@
     "refs": [
      "AES/65556"
     ],
+    "archived": true,
     "pc_key": "CH654BD",
     "miles": null
    },
@@ -13924,6 +13927,7 @@
     "refs": [
      "AES/65307"
     ],
+    "archived": true,
     "pc_key": "CW124QQ",
     "miles": 36
    },
@@ -13960,6 +13964,7 @@
     "refs": [
      "AES/65566"
     ],
+    "archived": true,
     "pc_key": "BB79PW",
     "miles": 35
    },
@@ -13996,6 +14001,7 @@
     "refs": [
      "AES/66039"
     ],
+    "archived": true,
     "pc_key": "L119DX",
     "miles": 21
    },
@@ -14097,6 +14103,7 @@
     "refs": [
      "AES/65577"
     ],
+    "archived": true,
     "pc_key": "WA46HN",
     "miles": 15
    }
@@ -15748,17 +15755,17 @@
       "bigchange_id": 205175766,
       "ref": "AES/65797",
       "desc": "20ft store",
-      "status": "booked",
+      "status": "complete",
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      }
     ],
     "notes": "deliver 20ft store",
     "destack": "",
-    "status": "booked",
+    "status": "complete",
     "bigchange_ids": [
      205175766
     ],
@@ -15820,17 +15827,17 @@
       "bigchange_id": 205762510,
       "ref": "AES/66259",
       "desc": "exchange of boss unit",
-      "status": "booked",
+      "status": "complete",
       "type": "Site Move / Exchange",
       "price": 200.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 200.0
      }
     ],
     "notes": "exchange of boss unit",
     "destack": "",
-    "status": "booked",
+    "status": "complete",
     "bigchange_ids": [
      205762510
     ],
@@ -15856,7 +15863,7 @@
       "bigchange_id": 206214605,
       "ref": "AES/66985",
       "desc": "Generator",
-      "status": "booked",
+      "status": "live",
       "type": "Hiab Collection",
       "price": 300.0,
       "est_price": null,
@@ -15866,7 +15873,7 @@
     ],
     "notes": "COLLECTION OF A GENERATOR JCB RUTHIN",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206214605
     ],
@@ -15929,7 +15936,7 @@
       "bigchange_id": 204954136,
       "ref": "AES/65634",
       "desc": "32ft",
-      "status": "booked",
+      "status": "live",
       "type": "25-50 Miles Hiab Collection",
       "price": 372.0,
       "est_price": null,
@@ -15940,28 +15947,28 @@
       "bigchange_id": 204954199,
       "ref": "AES/65635",
       "desc": "32ft",
-      "status": "booked",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 372.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 372.0
      },
      {
       "bigchange_id": 204954361,
       "ref": "AES/65636",
       "desc": "24ft",
-      "status": "booked",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 372.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 372.0
      }
     ],
     "notes": "collection of 32ft shower / collection of 32ft dry room / collection of 24ft canteen",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      204954136,
      204954199,
