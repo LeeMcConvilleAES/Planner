@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T12:46:50",
+ "generated_at": "2026-12-02T13:15:28",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -16070,7 +16070,7 @@
       "bigchange_id": 205853001,
       "ref": "AES/66348",
       "desc": "10ft store",
-      "status": "live",
+      "status": "complete",
       "type": "0-15m Hiab Collection",
       "price": 190.0,
       "est_price": null,
@@ -16080,7 +16080,7 @@
     ],
     "notes": "collection of 10ft store",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205853001
     ],
