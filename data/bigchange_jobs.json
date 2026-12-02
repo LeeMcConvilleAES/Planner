@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T16:29:14",
+ "generated_at": "2026-12-02T16:35:30",
  "window": [
   "2026-08-04",
   "2027-03-27"
@@ -17555,8 +17555,7 @@
     "order_number": "01-003236",
     "units": {
      "24ft": 3,
-     "2+1 toilet": 1,
-     "20ft": 1
+     "2+1 toilet": 1
     },
     "loads": [
      {
@@ -17602,35 +17601,22 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 190.0
-     },
-     {
-      "bigchange_id": 206340215,
-      "ref": "AES/67057",
-      "desc": "20ft",
-      "status": "booked",
-      "type": "0-15m Hiab Delivery",
-      "price": 190.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 190.0
      }
     ],
-    "notes": "del 24ft / del 2+1 , HT, steps, IBC / delivery of 24ft unit / delivery 24ft unit / delivery of 20ft store",
+    "notes": "del 24ft / del 2+1 , HT, steps, IBC / delivery of 24ft unit / delivery 24ft unit",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
      201210511,
      201210909,
      206339553,
-     206339909,
-     206340215
+     206339909
     ],
     "refs": [
      "AES/61454",
      "AES/61457",
      "AES/67055",
-     "AES/67056",
-     "AES/67057"
+     "AES/67056"
     ],
     "pc_key": "M145RR",
     "miles": 14
