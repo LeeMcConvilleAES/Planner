@@ -3395,6 +3395,12 @@
    "run": 1,
    "seq": 1
   },
+  "206442828": {
+   "day": "2026-12-10",
+   "driver": "PA",
+   "run": 1,
+   "seq": 1
+  },
   "206465812": {
    "day": "2026-12-09",
    "driver": "RB",
@@ -3960,6 +3966,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-03T14:13:21+00:00",
+ "updated_at": "2026-12-03T14:13:28+00:00",
  "updated_by": "office"
 }
