@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T10:55:04",
+ "generated_at": "2026-12-03T10:57:13",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -17523,7 +17523,7 @@
       "last_price": 220.0
      }
     ],
-    "notes": "MOVE ALL UNITS FROM COMPOUND TO AIRSIDE / DELIVER ALL UNITS TO AIRSIDE / DELIVER ALL UNITS AIRSIDE",
+    "notes": "MOVE ALL UNITS FROM COMPOUND TO AIRSIDE / MOVE  ALL UNITS TO AIRSIDE / MOVE  ALL UNITS AIRSIDE",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
