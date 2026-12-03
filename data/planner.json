@@ -3357,7 +3357,6 @@
   "2026-10-27",
   "2026-10-28",
   "2026-10-30",
-  "2026-12-04",
   "2026-12-07",
   "2026-12-08"
  ],
@@ -3836,6 +3835,11 @@
   }
  },
  "dismissed_matches": [],
+ "movement_orders": {
+  "bc-206394577": {
+   "done_on": "2026-12-03"
+  }
+ },
  "card_notes": {
   "bc-200296895": "enquiry: BOSS UNIT",
   "bc-200288866": "Not in Big Change. / enquiry: 10FT STORE",
@@ -3900,6 +3904,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-03T11:36:25+00:00",
+ "updated_at": "2026-12-03T11:36:33+00:00",
  "updated_by": "office"
 }
