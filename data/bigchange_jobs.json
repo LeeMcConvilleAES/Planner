@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T10:57:13",
+ "generated_at": "2026-12-03T11:34:22",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16328,7 +16328,7 @@
       "bigchange_id": 204475910,
       "ref": "AES/65294",
       "desc": "stairs c/w landing",
-      "status": "booked",
+      "status": "live",
       "type": "25-50 Miles Hiab Collection",
       "price": 365.0,
       "est_price": null,
@@ -16338,7 +16338,7 @@
     ],
     "notes": "collection of 24ft unit / collection of 2+1 staircase landing",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      204474089,
      204474307,
