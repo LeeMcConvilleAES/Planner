@@ -1,10 +1,10 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-02T17:13:06",
+ "generated_at": "2026-12-03T00:00:05",
  "window": [
-  "2026-08-04",
-  "2027-03-27"
+  "2026-08-05",
+  "2027-03-28"
  ],
  "jobs": {
   "2026-09-12": [
@@ -14156,6 +14156,7 @@
      "AES/65754",
      "AES/65755"
     ],
+    "archived": true,
     "pc_key": "LS175LA",
     "miles": 54
    },
@@ -14192,6 +14193,7 @@
     "refs": [
      "AES/66083"
     ],
+    "archived": true,
     "pc_key": "FY67BY",
     "miles": 40
    },
@@ -14264,6 +14266,7 @@
     "refs": [
      "AES/65555"
     ],
+    "archived": true,
     "pc_key": "M436AF",
     "miles": 23
    },
@@ -14327,6 +14330,7 @@
      "AES/65316",
      "AES/65317"
     ],
+    "archived": true,
     "pc_key": "HX61HL",
     "miles": 33
    },
@@ -14362,6 +14366,7 @@
     "refs": [
      "AES/66082"
     ],
+    "archived": true,
     "pc_key": "BB67JQ",
     "miles": 31
    }
