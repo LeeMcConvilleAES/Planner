@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T09:36:23",
+ "generated_at": "2026-12-03T09:56:57",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16197,7 +16197,7 @@
       "bigchange_id": 205928009,
       "ref": "AES/66393",
       "desc": "Solar Loo",
-      "status": "live",
+      "status": "complete",
       "type": "Hiab Delivery",
       "price": 447.0,
       "est_price": null,
@@ -16207,7 +16207,7 @@
     ],
     "notes": "delivery of  solar loo",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205928009
     ],
