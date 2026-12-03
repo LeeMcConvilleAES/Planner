@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T10:07:21",
+ "generated_at": "2026-12-03T10:11:29",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16712,7 +16712,7 @@
     "address": "OFF PINFOLD LANE , Manchester, M90 5BF",
     "order_number": "01-003732",
     "units": {
-     "32ft": 1
+     "32ft": 5
     },
     "loads": [
      {
@@ -16724,16 +16724,68 @@
       "price": null,
       "est_price": null,
       "price_source": null
+     },
+     {
+      "bigchange_id": 206409696,
+      "ref": "AES/67196",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 206409852,
+      "ref": "AES/67197",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 206410044,
+      "ref": "AES/67198",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 206410231,
+      "ref": "AES/67199",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
      }
     ],
-    "notes": "DELIVERY OF 32FT",
+    "notes": "DELIVERY OF 32FT / deliver 32ft",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
-     206394577
+     206394577,
+     206409696,
+     206409852,
+     206410044,
+     206410231
     ],
     "refs": [
-     "AES/67159"
+     "AES/67159",
+     "AES/67196",
+     "AES/67197",
+     "AES/67198",
+     "AES/67199"
     ],
     "pc_key": "M905BF",
     "miles": 19
