@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T14:44:44",
+ "generated_at": "2026-12-03T14:46:48",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16233,7 +16233,7 @@
       "bigchange_id": 205763662,
       "ref": "AES/66260",
       "desc": "mobile welfare",
-      "status": "booked",
+      "status": "complete",
       "type": "7.5t Transport Collection",
       "price": 100.0,
       "est_price": null,
@@ -16243,7 +16243,7 @@
     ],
     "notes": "collection of 16ft boss unit",
     "destack": "",
-    "status": "booked",
+    "status": "complete",
     "bigchange_ids": [
      205763662
     ],
@@ -16306,7 +16306,7 @@
       "bigchange_id": 204474089,
       "ref": "AES/65292",
       "desc": "24ft",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -16338,7 +16338,7 @@
     ],
     "notes": "collection of 24ft unit / collection of 2+1 staircase landing",
     "destack": "",
-    "status": "live",
+    "status": "booked",
     "bigchange_ids": [
      204474089,
      204474307,
