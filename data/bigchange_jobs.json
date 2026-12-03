@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T12:15:33",
+ "generated_at": "2026-12-03T12:17:39",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16946,83 +16946,6 @@
     ],
     "pc_key": "PR73HN",
     "miles": 17
-   },
-   {
-    "id": "bc-204013252",
-    "type": "Collection",
-    "col": "col",
-    "customer": "H H Smith&Sons",
-    "postcode": "BB2 3HH",
-    "address": "Blackburn Hospital Tower View Haslingden Road, Blackburn, BB2 3HH",
-    "order_number": "01-003518",
-    "units": {
-     "24ft": 2,
-     "2+1 toilet": 1,
-     "Static welfare": 1
-    },
-    "loads": [
-     {
-      "bigchange_id": 204013252,
-      "ref": "AES/64892",
-      "desc": "24ft",
-      "status": "booked",
-      "type": "0-25miles Hiab Collection",
-      "price": 220.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 220.0
-     },
-     {
-      "bigchange_id": 204013911,
-      "ref": "AES/64893",
-      "desc": "24ft",
-      "status": "booked",
-      "type": "0-25miles Hiab Collection",
-      "price": 220.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 220.0
-     },
-     {
-      "bigchange_id": 204014208,
-      "ref": "AES/64894",
-      "desc": "2+1 toilet",
-      "status": "booked",
-      "type": "0-25miles Hiab Collection",
-      "price": 320.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 320.0
-     },
-     {
-      "bigchange_id": 204014961,
-      "ref": "AES/64895",
-      "desc": "Static welfare",
-      "status": "booked",
-      "type": "0-25miles Hiab Collection",
-      "price": 220.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 220.0
-     }
-    ],
-    "notes": "collection of 24ft office / collection of 24ft canteen / collection of 2 + 1toilet block / collection of tank steps staircase  10ft store",
-    "destack": "",
-    "status": "booked",
-    "bigchange_ids": [
-     204013252,
-     204013911,
-     204014208,
-     204014961
-    ],
-    "refs": [
-     "AES/64892",
-     "AES/64893",
-     "AES/64894",
-     "AES/64895"
-    ],
-    "pc_key": "BB23HH",
-    "miles": 27
    }
   ],
   "2026-12-08": [
@@ -17541,6 +17464,83 @@
    }
   ],
   "2026-12-10": [
+   {
+    "id": "bc-204013252",
+    "type": "Collection",
+    "col": "col",
+    "customer": "H H Smith&Sons",
+    "postcode": "BB2 3HH",
+    "address": "Blackburn Hospital Tower View Haslingden Road, Blackburn, BB2 3HH",
+    "order_number": "01-003518",
+    "units": {
+     "24ft": 2,
+     "2+1 toilet": 1,
+     "tank steps staircase 10ft store": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 204013252,
+      "ref": "AES/64892",
+      "desc": "24ft",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 204013911,
+      "ref": "AES/64893",
+      "desc": "24ft",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 204014208,
+      "ref": "AES/64894",
+      "desc": "2+1 toilet",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 320.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 320.0
+     },
+     {
+      "bigchange_id": 204014961,
+      "ref": "AES/64895",
+      "desc": "tank steps staircase 10ft store",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     }
+    ],
+    "notes": "collection of 24ft office / collection of 24ft canteen / collection of 2 + 1toilet block  tank steps / collection of tank steps staircase  10ft store",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     204013252,
+     204013911,
+     204014208,
+     204014961
+    ],
+    "refs": [
+     "AES/64892",
+     "AES/64893",
+     "AES/64894",
+     "AES/64895"
+    ],
+    "pc_key": "BB23HH",
+    "miles": 27
+   },
    {
     "id": "bc-205647324",
     "type": "Collection",
