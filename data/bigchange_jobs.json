@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T07:50:23",
+ "generated_at": "2026-12-03T07:52:29",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16160,7 +16160,7 @@
       "bigchange_id": 205749705,
       "ref": "",
       "desc": "chemical toilet",
-      "status": "live",
+      "status": "complete",
       "type": "Toilet Delivery",
       "price": 45.0,
       "est_price": null,
@@ -16170,7 +16170,7 @@
     ],
     "notes": "delivery of chemical toilet",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205749591,
      205749705
