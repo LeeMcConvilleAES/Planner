@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T18:43:21",
+ "generated_at": "2026-12-03T20:16:32",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -17454,9 +17454,10 @@
       "desc": "Generator",
       "status": "booked",
       "type": "Hiab Delivery",
-      "price": null,
+      "price": 275.0,
       "est_price": null,
-      "price_source": null
+      "price_source": "job",
+      "last_price": 275.0
      }
     ],
     "notes": "Delivery 2 x 200kva generators",
