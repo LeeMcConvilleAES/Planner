@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T10:32:29",
+ "generated_at": "2026-12-03T10:34:39",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16153,7 +16153,7 @@
       "type": "Toilet Delivery",
       "price": 45.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 45.0
      },
      {
@@ -16164,7 +16164,7 @@
       "type": "Toilet Delivery",
       "price": 45.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 45.0
      }
     ],
@@ -16201,7 +16201,7 @@
       "type": "Hiab Delivery",
       "price": 447.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 447.0
      }
     ],
@@ -16372,7 +16372,7 @@
       "type": "Hiab Collection",
       "price": 330.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 330.0
      },
      {
@@ -16383,7 +16383,7 @@
       "type": "Hiab Collection",
       "price": 330.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 330.0
      }
     ],
