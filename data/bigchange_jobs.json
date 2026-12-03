@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T14:57:06",
+ "generated_at": "2026-12-03T15:15:39",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16430,7 +16430,7 @@
       "bigchange_id": 205446184,
       "ref": "AES/66035",
       "desc": "24ft",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -16451,7 +16451,7 @@
     ],
     "notes": "collwction of 32ft office / collection of 24ft canteen / collection of tank and steps",
     "destack": "",
-    "status": "live",
+    "status": "booked",
     "bigchange_ids": [
      205446128,
      205446184,
