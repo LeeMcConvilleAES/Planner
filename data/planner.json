@@ -3357,6 +3357,7 @@
   "2026-10-27",
   "2026-10-28",
   "2026-10-30",
+  "2026-12-07",
   "2026-12-08"
  ],
  "holidays": [
@@ -3898,6 +3899,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-03T11:26:00+00:00",
+ "updated_at": "2026-12-03T11:36:07+00:00",
  "updated_by": "office"
 }
