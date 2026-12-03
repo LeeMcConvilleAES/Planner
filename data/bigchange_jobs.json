@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T09:32:08",
+ "generated_at": "2026-12-03T09:36:23",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16368,7 +16368,7 @@
       "bigchange_id": 205429339,
       "ref": "AES/66032",
       "desc": "20ft store",
-      "status": "live",
+      "status": "complete",
       "type": "Hiab Collection",
       "price": 330.0,
       "est_price": null,
@@ -16389,7 +16389,7 @@
     ],
     "notes": "collection of 20ft store Laurentiu -",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205429339,
      205429635
