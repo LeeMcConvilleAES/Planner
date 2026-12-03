@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T08:09:02",
+ "generated_at": "2026-12-03T08:21:23",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -17280,6 +17280,42 @@
     "refs": [],
     "pc_key": "WN21PE",
     "miles": 10
+   },
+   {
+    "id": "bc-206390373",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Taylor Riding Construction",
+    "postcode": "WA3 7PQ",
+    "address": "Benson Road, Birchwood, WA3 7PQ",
+    "order_number": "01-003748",
+    "units": {
+     "10ft store": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206390373,
+      "ref": "AES/67158",
+      "desc": "10ft store",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 225.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 225.0
+     }
+    ],
+    "notes": "collection of 10ft store",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206390373
+    ],
+    "refs": [
+     "AES/67158"
+    ],
+    "pc_key": "WA37PQ",
+    "miles": 15
    }
   ],
   "2026-12-11": [
