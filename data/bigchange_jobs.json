@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T12:57:04",
+ "generated_at": "2026-12-03T13:07:22",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16269,7 +16269,7 @@
       "bigchange_id": 205863215,
       "ref": "AES/66358",
       "desc": "mobile welfare",
-      "status": "booked",
+      "status": "live",
       "type": "7.5t Transport Collection",
       "price": 100.0,
       "est_price": null,
@@ -16279,7 +16279,7 @@
     ],
     "notes": "BOSS UNIT COLLECTION",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      205863215
     ],
@@ -16430,7 +16430,7 @@
       "bigchange_id": 205446184,
       "ref": "AES/66035",
       "desc": "24ft",
-      "status": "booked",
+      "status": "live",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -16451,7 +16451,7 @@
     ],
     "notes": "collwction of 32ft office / collection of 24ft canteen / collection of tank and steps",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      205446128,
      205446184,
