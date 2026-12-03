@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T14:13:26",
+ "generated_at": "2026-12-03T14:44:44",
  "window": [
   "2026-08-05",
   "2027-03-28"
@@ -16328,7 +16328,7 @@
       "bigchange_id": 204475910,
       "ref": "AES/65294",
       "desc": "stairs c/w landing",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 365.0,
       "est_price": null,
