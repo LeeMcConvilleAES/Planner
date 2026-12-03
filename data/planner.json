@@ -2977,8 +2977,8 @@
   "205446510": {
    "day": "2026-12-07",
    "driver": "RB",
-   "run": 1,
-   "seq": 2
+   "run": 3,
+   "seq": 1
   },
   "205446920": {
    "day": "2026-12-01",
@@ -3819,6 +3819,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-03T11:07:57+00:00",
+ "updated_at": "2026-12-03T11:08:04+00:00",
  "updated_by": "office"
 }
