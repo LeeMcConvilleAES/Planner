@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T09:28:40",
+ "generated_at": "2026-12-04T09:58:26",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -17850,6 +17850,41 @@
     ],
     "pc_key": "FY67BY",
     "miles": 40
+   },
+   {
+    "id": "bc-206534473",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Thurston Group Ltd",
+    "postcode": "WF4 6AJ",
+    "address": "Quarry Hill , Estate , Horbury , Wakefield, Horbury, WF4 6AJ",
+    "order_number": "",
+    "units": {
+     "new thurston fire rated unit 24ft": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206534473,
+      "ref": "AES/67304",
+      "desc": "new thurston fire rated unit 24ft",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": null,
+      "est_price": null,
+      "price_source": null
+     }
+    ],
+    "notes": "Collect New Thurston Fire rated unit 24ft",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206534473
+    ],
+    "refs": [
+     "AES/67304"
+    ],
+    "pc_key": "WF46AJ",
+    "miles": 48
    }
   ],
   "2026-12-14": [
@@ -18883,7 +18918,17 @@
   ]
  },
  "stacking_unmatched": [],
- "enquiry_matches": [],
+ "enquiry_matches": [
+  {
+   "enquiry_id": "e-1795509752767",
+   "bigchange_card": "bc-206534473",
+   "level": "sure",
+   "why": "same day, same postcode",
+   "enquiry_customer": "THURSTON",
+   "bigchange_customer": "Thurston Group Ltd",
+   "day": "2026-12-11"
+  }
+ ],
  "distance": {
   "depot": "M469BE",
   "postcodes": [
