@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T12:02:13",
+ "generated_at": "2026-12-04T12:04:14",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -18270,7 +18270,7 @@
     "address": "Bromfield Court Radford Street, Stone, ST15 8ED",
     "order_number": "01-003752",
     "units": {
-     "20ft": 1
+     "20ft": 2
     },
     "loads": [
      {
@@ -18282,16 +18282,29 @@
       "price": null,
       "est_price": null,
       "price_source": null
+     },
+     {
+      "bigchange_id": 206553580,
+      "ref": "AES/67314",
+      "desc": "20ft",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": 310.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 310.0
      }
     ],
     "notes": "collection of 20ft store",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
-     206553488
+     206553488,
+     206553580
     ],
     "refs": [
-     "AES/67313"
+     "AES/67313",
+     "AES/67314"
     ],
     "pc_key": "ST158ED",
     "miles": 57
