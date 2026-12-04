@@ -3333,7 +3333,7 @@
    "day": "2026-12-11",
    "driver": "RB",
    "run": 1,
-   "seq": 2
+   "seq": 1
   },
   "206350391": {
    "day": "2026-12-08",
@@ -3488,7 +3488,7 @@
   "206534568": {
    "day": "2026-12-11",
    "driver": "RB",
-   "run": 1,
+   "run": 2,
    "seq": 1
   },
   "206534634": {
@@ -3501,7 +3501,7 @@
    "day": "2026-12-11",
    "driver": "RB",
    "run": 1,
-   "seq": 3
+   "seq": 2
   },
   "206568144": {
    "day": "2026-12-09",
@@ -4064,6 +4064,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-04T13:38:04+00:00",
+ "updated_at": "2026-12-04T13:38:16+00:00",
  "updated_by": "office"
 }
