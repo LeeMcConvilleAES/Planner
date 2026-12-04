@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T11:05:46",
+ "generated_at": "2026-12-04T11:35:23",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -16520,6 +16520,42 @@
      "AES/66159",
      "AES/66160",
      "AES/66161"
+    ],
+    "pc_key": "BD183JZ",
+    "miles": 49
+   },
+   {
+    "id": "bc-206549340",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Cahft builing",
+    "postcode": "BD18 3JZ",
+    "address": "Caroline Street, Shipley, BD18 3JZ",
+    "order_number": "01-003773",
+    "units": {
+     "24ft": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206549340,
+      "ref": "AES/67312",
+      "desc": "24ft",
+      "status": "booked",
+      "type": "25-50 Miles Hiab Collection",
+      "price": 265.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 265.0
+     }
+    ],
+    "notes": "collection of 24ft reactive unit",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206549340
+    ],
+    "refs": [
+     "AES/67312"
     ],
     "pc_key": "BD183JZ",
     "miles": 49
