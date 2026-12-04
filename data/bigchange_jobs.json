@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T12:22:36",
+ "generated_at": "2026-12-04T12:36:54",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -16697,7 +16697,7 @@
       "bigchange_id": 206072950,
       "ref": "AES/66882",
       "desc": "56ltrs fuel delivery",
-      "status": "live",
+      "status": "complete",
       "type": "Fuel Delivery",
       "price": 109.2,
       "est_price": null,
@@ -16707,7 +16707,7 @@
     ],
     "notes": "56ltrs fuel delivery",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      206072950
     ],
