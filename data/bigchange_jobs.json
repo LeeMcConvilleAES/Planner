@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T14:11:40",
+ "generated_at": "2026-12-04T14:47:14",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -16476,7 +16476,7 @@
       "bigchange_id": 205640239,
       "ref": "AES/66159",
       "desc": "32ft",
-      "status": "booked",
+      "status": "complete",
       "type": "25-50m Hiab Delivery",
       "price": 265.0,
       "est_price": null,
@@ -16487,7 +16487,7 @@
       "bigchange_id": 205640408,
       "ref": "AES/66160",
       "desc": "3+1 toilet",
-      "status": "booked",
+      "status": "live",
       "type": "25-50m Hiab Delivery",
       "price": 265.0,
       "est_price": null,
@@ -16508,7 +16508,7 @@
     ],
     "notes": "delivery of 32ft unit / delivery of 3+1 toilet block / 1 x staircase",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      205639921,
      205640239,
@@ -16540,7 +16540,7 @@
       "bigchange_id": 206549340,
       "ref": "AES/67312",
       "desc": "24ft",
-      "status": "booked",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -16550,7 +16550,7 @@
     ],
     "notes": "collection of 24ft reactive unit",
     "destack": "",
-    "status": "booked",
+    "status": "complete",
     "bigchange_ids": [
      206549340
     ],
