@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T11:35:23",
+ "generated_at": "2026-12-04T12:02:13",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -18260,6 +18260,41 @@
     ],
     "pc_key": "L313FA",
     "miles": 27
+   },
+   {
+    "id": "bc-206553488",
+    "type": "Collection",
+    "col": "col",
+    "customer": "CLC CONTRACTORS",
+    "postcode": "ST15 8ED",
+    "address": "Bromfield Court Radford Street, Stone, ST15 8ED",
+    "order_number": "01-003752",
+    "units": {
+     "20ft": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206553488,
+      "ref": "AES/67313",
+      "desc": "20ft",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": null,
+      "est_price": null,
+      "price_source": null
+     }
+    ],
+    "notes": "collection of 20ft store",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206553488
+    ],
+    "refs": [
+     "AES/67313"
+    ],
+    "pc_key": "ST158ED",
+    "miles": 57
    }
   ],
   "2026-12-16": [
