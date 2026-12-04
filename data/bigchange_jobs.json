@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T13:32:33",
+ "generated_at": "2026-12-04T13:34:36",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -16733,7 +16733,7 @@
       "bigchange_id": 205912642,
       "ref": "AES/66390",
       "desc": "mobile welfare",
-      "status": "live",
+      "status": "complete",
       "type": "7.5t Transport Collection",
       "price": 100.0,
       "est_price": null,
@@ -16743,7 +16743,7 @@
     ],
     "notes": "collection of boss unit",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205912642
     ],
@@ -17658,6 +17658,41 @@
     ],
     "pc_key": "M905BF",
     "miles": 19
+   },
+   {
+    "id": "bc-206568144",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Grean Power Rentals Ltd",
+    "postcode": "CH5 2LW",
+    "address": "Shotton Papermill , Deeside , Deeside, CH5 2LW",
+    "order_number": "",
+    "units": {
+     "20kva generator & fuel tank": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206568144,
+      "ref": "AES/67337",
+      "desc": "20kva generator & fuel tank",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": null,
+      "est_price": null,
+      "price_source": null
+     }
+    ],
+    "notes": "Collect 20KVA Generator & Fuel Tank",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206568144
+    ],
+    "refs": [
+     "AES/67337"
+    ],
+    "pc_key": "CH52LW",
+    "miles": 44
    }
   ],
   "2026-12-10": [
