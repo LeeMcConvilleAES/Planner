@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T10:00:35",
+ "generated_at": "2026-12-04T10:03:00",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -17858,17 +17858,15 @@
     "customer": "Thurston Group Ltd",
     "postcode": "WF4 6AJ",
     "address": "Quarry Hill , Estate , Horbury , Wakefield, Horbury, WF4 6AJ",
-    "order_number": "",
+    "order_number": "02310",
     "units": {
-     "new thurston fire rated unit 24ft": 1,
-     "24ft thurston unit": 1,
-     "new thurston unit": 1
+     "24ft": 4
     },
     "loads": [
      {
       "bigchange_id": 206534473,
       "ref": "AES/67304",
-      "desc": "new thurston fire rated unit 24ft",
+      "desc": "24ft",
       "status": "booked",
       "type": "Hiab Collection",
       "price": null,
@@ -17878,7 +17876,7 @@
      {
       "bigchange_id": 206534568,
       "ref": "AES/67305",
-      "desc": "24ft thurston unit",
+      "desc": "24ft",
       "status": "booked",
       "type": "Hiab Collection",
       "price": null,
@@ -17888,7 +17886,18 @@
      {
       "bigchange_id": 206534634,
       "ref": "AES/67306",
-      "desc": "new thurston unit",
+      "desc": "24ft",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": 350.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 350.0
+     },
+     {
+      "bigchange_id": 206534674,
+      "ref": "AES/67307",
+      "desc": "24ft",
       "status": "booked",
       "type": "Hiab Collection",
       "price": 350.0,
@@ -17903,47 +17912,13 @@
     "bigchange_ids": [
      206534473,
      206534568,
-     206534634
+     206534634,
+     206534674
     ],
     "refs": [
      "AES/67304",
      "AES/67305",
-     "AES/67306"
-    ],
-    "pc_key": "WF46AJ",
-    "miles": 48
-   },
-   {
-    "id": "bc-206534674",
-    "type": "Collection",
-    "col": "col",
-    "customer": "Thurston Group Ltd",
-    "postcode": "WF4 6AJ",
-    "address": "Quarry Hill , Estate , Horbury , Wakefield, Horbury, WF4 6AJ",
-    "order_number": "02310",
-    "units": {
-     "new thurston unit": 1
-    },
-    "loads": [
-     {
-      "bigchange_id": 206534674,
-      "ref": "AES/67307",
-      "desc": "new thurston unit",
-      "status": "booked",
-      "type": "Hiab Collection",
-      "price": 350.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 350.0
-     }
-    ],
-    "notes": "Collect New Thurston Unit",
-    "destack": "",
-    "status": "booked",
-    "bigchange_ids": [
-     206534674
-    ],
-    "refs": [
+     "AES/67306",
      "AES/67307"
     ],
     "pc_key": "WF46AJ",
