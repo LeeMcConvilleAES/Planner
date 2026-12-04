@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T09:58:26",
+ "generated_at": "2026-12-04T10:00:35",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -17860,7 +17860,9 @@
     "address": "Quarry Hill , Estate , Horbury , Wakefield, Horbury, WF4 6AJ",
     "order_number": "",
     "units": {
-     "new thurston fire rated unit 24ft": 1
+     "new thurston fire rated unit 24ft": 1,
+     "24ft thurston unit": 1,
+     "new thurston unit": 1
     },
     "loads": [
      {
@@ -17872,16 +17874,77 @@
       "price": null,
       "est_price": null,
       "price_source": null
+     },
+     {
+      "bigchange_id": 206534568,
+      "ref": "AES/67305",
+      "desc": "24ft thurston unit",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": null,
+      "est_price": null,
+      "price_source": null
+     },
+     {
+      "bigchange_id": 206534634,
+      "ref": "AES/67306",
+      "desc": "new thurston unit",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": 350.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 350.0
      }
     ],
-    "notes": "Collect New Thurston Fire rated unit 24ft",
+    "notes": "Collect New Thurston Fire rated unit 24ft / collect 24ft thurston unit / Collect new Thurston unit",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
-     206534473
+     206534473,
+     206534568,
+     206534634
     ],
     "refs": [
-     "AES/67304"
+     "AES/67304",
+     "AES/67305",
+     "AES/67306"
+    ],
+    "pc_key": "WF46AJ",
+    "miles": 48
+   },
+   {
+    "id": "bc-206534674",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Thurston Group Ltd",
+    "postcode": "WF4 6AJ",
+    "address": "Quarry Hill , Estate , Horbury , Wakefield, Horbury, WF4 6AJ",
+    "order_number": "02310",
+    "units": {
+     "new thurston unit": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206534674,
+      "ref": "AES/67307",
+      "desc": "new thurston unit",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": 350.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 350.0
+     }
+    ],
+    "notes": "Collect New Thurston Unit",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206534674
+    ],
+    "refs": [
+     "AES/67307"
     ],
     "pc_key": "WF46AJ",
     "miles": 48
@@ -18918,17 +18981,7 @@
   ]
  },
  "stacking_unmatched": [],
- "enquiry_matches": [
-  {
-   "enquiry_id": "e-1795509752767",
-   "bigchange_card": "bc-206534473",
-   "level": "sure",
-   "why": "same day, same postcode",
-   "enquiry_customer": "THURSTON",
-   "bigchange_customer": "Thurston Group Ltd",
-   "day": "2026-12-11"
-  }
- ],
+ "enquiry_matches": [],
  "distance": {
   "depot": "M469BE",
   "postcodes": [
