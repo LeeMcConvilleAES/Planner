@@ -3853,7 +3853,27 @@
    "to": "2026-12-02"
   }
  ],
- "enquiries": [],
+ "enquiries": [
+  {
+   "id": "e-1796385433201",
+   "day": "2026-12-14",
+   "col": "col",
+   "customer": "MITCH",
+   "postcode": "BL4 8AY",
+   "po": "",
+   "items": [
+    "32FT",
+    "32FT",
+    "3+1",
+    "TANK",
+    "STEPS X2  IBC X2",
+    "20FT STORE STAIRCASE AND LANDING"
+   ],
+   "notes": "",
+   "created_at": "2026-12-04T11:57:13",
+   "created_by": "office"
+  }
+ ],
  "conversions": {
   "e-j-cfe2675e3b": {
    "card": "bc-200296895",
@@ -4016,6 +4036,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-04T11:55:48+00:00",
+ "updated_at": "2026-12-04T11:57:13+00:00",
  "updated_by": "office"
 }
