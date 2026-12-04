@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T14:49:21",
+ "generated_at": "2026-12-04T15:59:31",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -18012,9 +18012,10 @@
       "desc": "24ft",
       "status": "booked",
       "type": "Hiab Collection",
-      "price": null,
+      "price": 350.0,
       "est_price": null,
-      "price_source": null
+      "price_source": "job",
+      "last_price": 350.0
      },
      {
       "bigchange_id": 206534568,
