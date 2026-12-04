@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T13:11:39",
+ "generated_at": "2026-12-04T13:32:33",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -17922,6 +17922,42 @@
     ],
     "pc_key": "FY67BY",
     "miles": 40
+   },
+   {
+    "id": "bc-206567634",
+    "type": "Collection",
+    "col": "col",
+    "customer": "CoOp Live Arena",
+    "postcode": "M11 3DL",
+    "address": "Manchester, M11 3DL",
+    "order_number": "CO Op Live - Ryan",
+    "units": {
+     "Generator": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206567634,
+      "ref": "AES/67336",
+      "desc": "Generator",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": 275.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 275.0
+     }
+    ],
+    "notes": "Collect 2 x Generators CO Op Live",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206567634
+    ],
+    "refs": [
+     "AES/67336"
+    ],
+    "pc_key": "M113DL",
+    "miles": null
    },
    {
     "id": "bc-206534473",
