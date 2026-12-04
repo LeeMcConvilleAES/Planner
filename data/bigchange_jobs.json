@@ -1,10 +1,10 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-03T20:16:32",
+ "generated_at": "2026-12-04T00:00:02",
  "window": [
-  "2026-08-05",
-  "2027-03-28"
+  "2026-08-06",
+  "2027-03-29"
  ],
  "jobs": {
   "2026-09-12": [
@@ -14230,6 +14230,7 @@
     "refs": [
      "AES/65886"
     ],
+    "archived": true,
     "pc_key": "YO611SR",
     "miles": 88
    },
@@ -14405,6 +14406,7 @@
     "refs": [
      "AES/66139"
     ],
+    "archived": true,
     "pc_key": "M320JT",
     "miles": 11
    },
@@ -14482,6 +14484,7 @@
      "AES/65575",
      "AES/65576"
     ],
+    "archived": true,
     "pc_key": "BL12NP",
     "miles": 6
    },
@@ -14518,6 +14521,7 @@
     "refs": [
      "AES/66138"
     ],
+    "archived": true,
     "pc_key": "ST51LT",
     "miles": 47
    },
@@ -14552,6 +14556,7 @@
      205612121
     ],
     "refs": [],
+    "archived": true,
     "pc_key": "PR40FY",
     "miles": 28
    },
@@ -14588,6 +14593,7 @@
     "refs": [
      "AES/65318"
     ],
+    "archived": true,
     "pc_key": "HX61HL",
     "miles": 33
    },
@@ -14665,6 +14671,7 @@
      "AES/65408",
      "AES/65409"
     ],
+    "archived": true,
     "pc_key": "L300QR",
     "miles": 25
    }
