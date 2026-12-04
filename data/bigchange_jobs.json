@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T08:44:19",
+ "generated_at": "2026-12-04T08:54:31",
  "window": [
   "2026-08-06",
   "2027-03-29"
@@ -16305,7 +16305,7 @@
     "address": "11 White Lodge, Lycester Rd, Knutsford, WA16 8QR",
     "order_number": "01-003555",
     "units": {
-     "24ft": 2,
+     "24ft": 1,
      "stairs c/w landing": 1
     },
     "loads": [
@@ -16318,17 +16318,6 @@
       "price": 265.0,
       "est_price": null,
       "price_source": "invoice",
-      "last_price": 265.0
-     },
-     {
-      "bigchange_id": 204474307,
-      "ref": "AES/65293",
-      "desc": "24ft",
-      "status": "booked",
-      "type": "25-50 Miles Hiab Collection",
-      "price": 265.0,
-      "est_price": null,
-      "price_source": "job",
       "last_price": 265.0
      },
      {
@@ -16345,15 +16334,13 @@
     ],
     "notes": "collection of 24ft unit / collection of 2+1 staircase landing",
     "destack": "",
-    "status": "booked",
+    "status": "complete",
     "bigchange_ids": [
      204474089,
-     204474307,
      204475910
     ],
     "refs": [
      "AES/65292",
-     "AES/65293",
      "AES/65294"
     ],
     "pc_key": "WA168QR",
@@ -16418,8 +16405,7 @@
     "order_number": "01-003654",
     "units": {
      "32ft": 1,
-     "24ft": 1,
-     "Effluent Tank & Steps": 1
+     "24ft": 1
     },
     "loads": [
      {
@@ -16443,31 +16429,18 @@
       "est_price": null,
       "price_source": "invoice",
       "last_price": 265.0
-     },
-     {
-      "bigchange_id": 205446254,
-      "ref": "AES/66036",
-      "desc": "Effluent Tank & Steps",
-      "status": "booked",
-      "type": "25-50 Miles Hiab Collection",
-      "price": 265.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 265.0
      }
     ],
-    "notes": "collwction of 32ft office / collection of 24ft canteen / collection of tank and steps",
+    "notes": "collwction of 32ft office / collection of 24ft canteen",
     "destack": "",
-    "status": "booked",
+    "status": "complete",
     "bigchange_ids": [
      205446128,
-     205446184,
-     205446254
+     205446184
     ],
     "refs": [
      "AES/66034",
-     "AES/66035",
-     "AES/66036"
+     "AES/66035"
     ],
     "pc_key": "WN60PY",
     "miles": 14
@@ -16525,7 +16498,7 @@
       "bigchange_id": 205640583,
       "ref": "AES/66161",
       "desc": "stairs c/w landing",
-      "status": "live",
+      "status": "complete",
       "type": "25-50m Hiab Delivery",
       "price": 265.0,
       "est_price": null,
@@ -16652,7 +16625,7 @@
       "bigchange_id": 206448944,
       "ref": "AES/67221",
       "desc": "20ft",
-      "status": "booked",
+      "status": "live",
       "type": "0-25miles Hiab Collection",
       "price": 220.0,
       "est_price": null,
@@ -16662,7 +16635,7 @@
     ],
     "notes": "COLLECTION OF 20FT STORE 8366",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206448944
     ],
@@ -16743,6 +16716,78 @@
     ],
     "pc_key": "M55FW",
     "miles": 9
+   },
+   {
+    "id": "bc-204474307",
+    "type": "Collection",
+    "col": "col",
+    "customer": "P H Property Holdings Ltd",
+    "postcode": "WA16 8QR",
+    "address": "11 White Lodge, Lycester Rd, Knutsford, WA16 8QR",
+    "order_number": "01-003555",
+    "units": {
+     "24ft": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 204474307,
+      "ref": "AES/65293",
+      "desc": "24ft",
+      "status": "complete",
+      "type": "25-50 Miles Hiab Collection",
+      "price": 265.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 265.0
+     }
+    ],
+    "notes": "collection of 24ft",
+    "destack": "",
+    "status": "complete",
+    "bigchange_ids": [
+     204474307
+    ],
+    "refs": [
+     "AES/65293"
+    ],
+    "pc_key": "WA168QR",
+    "miles": 25
+   },
+   {
+    "id": "bc-205446254",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Persimmon Homes",
+    "postcode": "WN6 0PY",
+    "address": "Pepper Lane, Standish, WN6 0PY",
+    "order_number": "01-003654",
+    "units": {
+     "Effluent Tank & Steps": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 205446254,
+      "ref": "AES/66036",
+      "desc": "Effluent Tank & Steps",
+      "status": "booked",
+      "type": "25-50 Miles Hiab Collection",
+      "price": 265.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 265.0
+     }
+    ],
+    "notes": "collection of tank and steps",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     205446254
+    ],
+    "refs": [
+     "AES/66036"
+    ],
+    "pc_key": "WN60PY",
+    "miles": 14
    }
   ],
   "2026-12-07": [
