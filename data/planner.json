@@ -3853,25 +3853,7 @@
    "to": "2026-12-02"
   }
  ],
- "enquiries": [
-  {
-   "id": "e-1795707223518",
-   "day": "2026-12-14",
-   "col": "col",
-   "customer": "pete",
-   "postcode": "BL4",
-   "po": "",
-   "items": [
-    "32ft",
-    "32ft",
-    "20ft",
-    "20ft"
-   ],
-   "notes": "",
-   "created_at": "2026-11-26T15:33:43",
-   "created_by": "office"
-  }
- ],
+ "enquiries": [],
  "conversions": {
   "e-j-cfe2675e3b": {
    "card": "bc-200296895",
@@ -4034,6 +4016,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-04T11:46:45+00:00",
+ "updated_at": "2026-12-04T11:55:48+00:00",
  "updated_by": "office"
 }
