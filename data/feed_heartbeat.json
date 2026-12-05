@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-05T03:00:43+00:00",
- "checked_at_local": "2026-12-05 03:00:43",
+ "checked_at": "2026-12-05T04:00:13+00:00",
+ "checked_at_local": "2026-12-05 04:00:13",
  "outcome": "unchanged since the last write",
  "ken_version": "32.5",
- "interval_seconds": 3600
+ "interval_seconds": 1800
 }
