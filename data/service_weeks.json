@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T10:29:21",
+ "generated_at": "2026-12-07T11:29:48",
  "window": [
   "2026-09-14",
   "2026-12-07"
@@ -454,12 +454,12 @@
     "miles": 1852.0
    },
    "SB": {
-    "jobs": 69,
+    "jobs": 72,
     "booked": 72,
-    "charged": 2416.0,
-    "invoiced": 68,
+    "charged": 2566.0,
+    "invoiced": 71,
     "unpriced": 0,
-    "miles": 1220.0
+    "miles": 1247.0
    },
    "SE": {
     "jobs": 56,
@@ -480,12 +480,12 @@
     "miles": 0
    },
    "JM": {
-    "jobs": 0,
+    "jobs": 2,
     "booked": 19,
-    "charged": 0.0,
-    "invoiced": 0,
+    "charged": 150.0,
+    "invoiced": 2,
     "unpriced": 0,
-    "miles": 0
+    "miles": 48.0
    },
    "JP": {
     "jobs": 0,
@@ -496,20 +496,20 @@
     "miles": 0
    },
    "SB": {
-    "jobs": 3,
+    "jobs": 4,
     "booked": 67,
-    "charged": 0.0,
-    "invoiced": 0,
-    "unpriced": 3,
-    "miles": 122.0
+    "charged": 215.0,
+    "invoiced": 4,
+    "unpriced": 0,
+    "miles": 170.0
    },
    "SE": {
-    "jobs": 6,
-    "booked": 40,
-    "charged": 0.0,
-    "invoiced": 0,
-    "unpriced": 6,
-    "miles": 239.0
+    "jobs": 7,
+    "booked": 41,
+    "charged": 170.0,
+    "invoiced": 6,
+    "unpriced": 1,
+    "miles": 263.0
    }
   }
  },
