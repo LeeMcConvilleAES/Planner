@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T12:29:54",
+ "generated_at": "2026-12-07T13:30:10",
  "window": [
   "2026-09-14",
   "2026-12-07"
@@ -17,7 +17,7 @@
   "2026-09-14": {
    "AU": {
     "jobs": 16,
-    "booked": 16,
+    "booked": 20,
     "charged": 585.0,
     "invoiced": 16,
     "unpriced": 0,
@@ -25,7 +25,7 @@
    },
    "JM": {
     "jobs": 33,
-    "booked": 35,
+    "booked": 34,
     "charged": 2280.0,
     "invoiced": 33,
     "unpriced": 0,
@@ -473,7 +473,7 @@
   "2026-12-07": {
    "AU": {
     "jobs": 0,
-    "booked": 5,
+    "booked": 21,
     "charged": 0.0,
     "invoiced": 0,
     "unpriced": 0,
@@ -481,7 +481,7 @@
    },
    "JM": {
     "jobs": 3,
-    "booked": 19,
+    "booked": 3,
     "charged": 150.0,
     "invoiced": 2,
     "unpriced": 1,
@@ -496,27 +496,27 @@
     "miles": 0
    },
    "SB": {
-    "jobs": 5,
+    "jobs": 6,
     "booked": 68,
     "charged": 275.0,
     "invoiced": 4,
-    "unpriced": 0,
-    "miles": 214.0
+    "unpriced": 1,
+    "miles": 248.0
    },
    "SE": {
-    "jobs": 7,
+    "jobs": 9,
     "booked": 41,
-    "charged": 170.0,
+    "charged": 270.0,
     "invoiced": 6,
     "unpriced": 1,
-    "miles": 263.0
+    "miles": 327.0
    }
   }
  },
  "skipped": {
   "transport_or_stack": 733,
   "cancelled": 0,
-  "unallocated": 6,
+  "unallocated": 3,
   "unknown_driver": {
    "kirt seddon": 174,
    "rob sawyer": 149,
