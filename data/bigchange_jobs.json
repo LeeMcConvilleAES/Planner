@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T09:23:46",
+ "generated_at": "2026-12-07T09:26:18",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -16918,7 +16918,7 @@
       "bigchange_id": 206413770,
       "ref": "AES/67205",
       "desc": "mobile welfare",
-      "status": "booked",
+      "status": "live",
       "type": "7.5t Transport Delivery",
       "price": 100.0,
       "est_price": null,
@@ -16928,7 +16928,7 @@
     ],
     "notes": "delivery of boss unit",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206413770
     ],
