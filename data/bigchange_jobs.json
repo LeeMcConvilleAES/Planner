@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T16:45:37",
+ "generated_at": "2026-12-07T16:47:44",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -18647,6 +18647,42 @@
     ],
     "pc_key": "ST158ED",
     "miles": 57
+   },
+   {
+    "id": "bc-206758317",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Essity UK",
+    "postcode": "CH6 5PU",
+    "address": "Oakenholt Factory, Chester Rd, Flint, CH6 5PU",
+    "order_number": "01-003789",
+    "units": {
+     "32ft": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206758317,
+      "ref": "AES/67566",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "25-50 Miles Hiab Collection",
+      "price": 265.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 265.0
+     }
+    ],
+    "notes": "collection of 32ft unit  unit number 8774J",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206758317
+    ],
+    "refs": [
+     "AES/67566"
+    ],
+    "pc_key": "CH65PU",
+    "miles": 45
    }
   ],
   "2026-12-16": [
@@ -18727,42 +18763,6 @@
     "miles": 14
    },
    {
-    "id": "bc-206758317",
-    "type": "Collection",
-    "col": "col",
-    "customer": "Essity UK",
-    "postcode": "CH6 5PU",
-    "address": "Oakenholt Factory, Chester Rd, Flint, CH6 5PU",
-    "order_number": "01-003789",
-    "units": {
-     "32ft": 1
-    },
-    "loads": [
-     {
-      "bigchange_id": 206758317,
-      "ref": "AES/67566",
-      "desc": "32ft",
-      "status": "booked",
-      "type": "25-50 Miles Hiab Collection",
-      "price": 265.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 265.0
-     }
-    ],
-    "notes": "collection of 32ft unit  unit number 8774J",
-    "destack": "",
-    "status": "booked",
-    "bigchange_ids": [
-     206758317
-    ],
-    "refs": [
-     "AES/67566"
-    ],
-    "pc_key": "CH65PU",
-    "miles": 45
-   },
-   {
     "id": "bc-206759332",
     "type": "Collection",
     "col": "col",
@@ -18771,7 +18771,8 @@
     "address": "B2222 - GREYFRIAR AND WHITEFRIAR COURT , 1 WHITEFRIER COURT , BLACKFRIERS COURT , SPINNINGFIELDS , MANCHESTER, M3 7FR",
     "order_number": "01-003790",
     "units": {
-     "32ft": 2
+     "32ft": 2,
+     "stairs c/w landing": 1
     },
     "loads": [
      {
@@ -18794,18 +18795,31 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 190.0
+     },
+     {
+      "bigchange_id": 206759537,
+      "ref": "AES/67569",
+      "desc": "stairs c/w landing",
+      "status": "booked",
+      "type": "0-15m Hiab Collection",
+      "price": 290.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 290.0
      }
     ],
-    "notes": "collection of 32ft / collection of 32ft unit",
+    "notes": "collection of 32ft 7370 / collection of 32ft unit 7781 / staircase",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
      206759332,
-     206759438
+     206759438,
+     206759537
     ],
     "refs": [
      "AES/67567",
-     "AES/67568"
+     "AES/67568",
+     "AES/67569"
     ],
     "pc_key": "M37FR",
     "miles": 12
