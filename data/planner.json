@@ -4019,14 +4019,6 @@
    "driver": "",
    "from": "2026-12-02",
    "to": "2026-12-02"
-  },
-  {
-   "id": "v-1796629938842",
-   "reg": "PN74 NCZ",
-   "type": "SERVICE",
-   "driver": "",
-   "from": "2026-12-07",
-   "to": "2026-12-07"
   }
  ],
  "enquiries": [
@@ -4215,6 +4207,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-07T07:52:55+00:00",
+ "updated_at": "2026-12-07T07:53:23+00:00",
  "updated_by": "office"
 }
