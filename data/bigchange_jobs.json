@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T14:54:04",
+ "generated_at": "2026-12-07T16:31:06",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -17391,6 +17391,55 @@
     ],
     "pc_key": "BD193PX",
     "miles": 41
+   },
+   {
+    "id": "bc-206757699",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Eldapoint",
+    "postcode": "L33 7SG",
+    "address": "Charley Wood Road., Knowlsley Ind. est., Liverpool, L33 7SG",
+    "order_number": "01-002746",
+    "units": {
+     "32ft": 2
+    },
+    "loads": [
+     {
+      "bigchange_id": 206757699,
+      "ref": "AES/67564",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 206757759,
+      "ref": "AES/67565",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "25-50 Miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     }
+    ],
+    "notes": "collection 32ft / collection of 32ft",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206757699,
+     206757759
+    ],
+    "refs": [
+     "AES/67564",
+     "AES/67565"
+    ],
+    "pc_key": "L337SG",
+    "miles": 21
    },
    {
     "id": "bc-205649105",
