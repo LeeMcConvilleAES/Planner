@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T11:52:39",
+ "generated_at": "2026-12-07T11:54:47",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -19067,7 +19067,8 @@
     "order_number": "01-003781",
     "units": {
      "20ft": 2,
-     "2+1 toilet": 1
+     "2+1 toilet": 1,
+     "stairs c/w landing": 1
     },
     "loads": [
      {
@@ -19102,20 +19103,33 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 290.0
+     },
+     {
+      "bigchange_id": 206713117,
+      "ref": "AES/67408",
+      "desc": "stairs c/w landing",
+      "status": "booked",
+      "type": "0-15m Hiab Delivery",
+      "price": 190.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 190.0
      }
     ],
-    "notes": "delivery of 20ft unit / delivery of 2+1 tank and steps",
+    "notes": "delivery of 20ft unit / delivery of 2+1 tank and steps / delivery of staircase",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
      206712600,
      206712663,
-     206712763
+     206712763,
+     206713117
     ],
     "refs": [
      "AES/67405",
      "AES/67406",
-     "AES/67407"
+     "AES/67407",
+     "AES/67408"
     ],
     "pc_key": "M281LW",
     "miles": 4
