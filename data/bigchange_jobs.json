@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T10:03:27",
+ "generated_at": "2026-12-07T10:07:38",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -16998,7 +16998,7 @@
       "bigchange_id": 206410231,
       "ref": "AES/67199",
       "desc": "32ft",
-      "status": "booked",
+      "status": "live",
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
@@ -17019,7 +17019,7 @@
     ],
     "notes": "DELIVERY OF 32FT / deliver 32ft",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206394577,
      206409696,
