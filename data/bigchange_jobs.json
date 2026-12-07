@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T08:02:38",
+ "generated_at": "2026-12-07T08:08:44",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -16897,7 +16897,7 @@
       "bigchange_id": 206409696,
       "ref": "AES/67196",
       "desc": "32ft",
-      "status": "booked",
+      "status": "live",
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
@@ -16919,7 +16919,7 @@
       "bigchange_id": 206410044,
       "ref": "AES/67198",
       "desc": "32ft",
-      "status": "booked",
+      "status": "live",
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
