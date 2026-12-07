@@ -4060,6 +4060,24 @@
    "notes": "",
    "created_at": "2026-12-04T11:57:13",
    "created_by": "office"
+  },
+  {
+   "id": "e-1796634832008",
+   "day": "2026-12-16",
+   "col": "del",
+   "customer": "jake",
+   "postcode": "WORSLEY",
+   "po": "",
+   "items": [
+    "24ft",
+    "24ft",
+    "20ft",
+    "20ft",
+    "stacking"
+   ],
+   "notes": "",
+   "created_at": "2026-12-07T09:13:52",
+   "created_by": "office"
   }
  ],
  "conversions": {
@@ -4230,6 +4248,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-07T09:05:32+00:00",
+ "updated_at": "2026-12-07T09:13:53+00:00",
  "updated_by": "office"
 }
