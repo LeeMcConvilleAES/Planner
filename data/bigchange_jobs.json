@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T09:19:26",
+ "generated_at": "2026-12-07T09:21:36",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -18244,7 +18244,8 @@
     "address": "CARTER STREET , FARNWORTH , BOLTON , BL4 8HQ",
     "order_number": "01-003775",
     "units": {
-     "32ft": 2
+     "32ft": 2,
+     "3+1 toilet": 1
     },
     "loads": [
      {
@@ -18268,18 +18269,31 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 195.0
+     },
+     {
+      "bigchange_id": 206687208,
+      "ref": "AES/67402",
+      "desc": "3+1 toilet",
+      "status": "booked",
+      "type": "0-15m Hiab Collection",
+      "price": 195.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 195.0
      }
     ],
-    "notes": "collection of 32ft",
+    "notes": "collection of 32ft / collection of 3+1 toilet  tank steps x2 ibc",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
      206686850,
-     206687031
+     206687031,
+     206687208
     ],
     "refs": [
      "AES/67400",
-     "AES/67401"
+     "AES/67401",
+     "AES/67402"
     ],
     "pc_key": "BL48HQ",
     "miles": 7
