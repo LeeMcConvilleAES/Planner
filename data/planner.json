@@ -4197,6 +4197,10 @@
    "bc-202590193",
    "bc-202456931",
    "bc-202633526"
+  ],
+  "2026-12-08|del": [
+   "bc-206410832",
+   "bc-205648964"
   ]
  },
  "migration": {
@@ -4231,6 +4235,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-07T14:26:15+00:00",
+ "updated_at": "2026-12-07T15:50:47+00:00",
  "updated_by": "office"
 }
