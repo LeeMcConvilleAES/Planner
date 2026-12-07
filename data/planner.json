@@ -4025,6 +4025,14 @@
    "driver": "",
    "from": "2026-12-02",
    "to": "2026-12-02"
+  },
+  {
+   "id": "v-1796632365072",
+   "reg": "YK25 CXE",
+   "type": "PMI",
+   "driver": "",
+   "from": "2026-12-10",
+   "to": "2026-12-10"
   }
  ],
  "enquiries": [
@@ -4216,6 +4224,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-07T08:23:49+00:00",
+ "updated_at": "2026-12-07T08:32:45+00:00",
  "updated_by": "office"
 }
