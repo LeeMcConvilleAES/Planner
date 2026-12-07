@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T14:37:39",
+ "generated_at": "2026-12-07T14:54:04",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -17391,42 +17391,6 @@
     ],
     "pc_key": "BD193PX",
     "miles": 41
-   },
-   {
-    "id": "bc-206283108",
-    "type": "Collection",
-    "col": "col",
-    "customer": "Baxter Homes Ltd",
-    "postcode": "FY6 7BY",
-    "address": "Land Adj. 45 Tithebarn Street, Poulton-le-Fylde, FY6 7BY",
-    "order_number": "01-003743",
-    "units": {
-     "Effluent Tank": 1
-    },
-    "loads": [
-     {
-      "bigchange_id": 206283108,
-      "ref": "AES/67051",
-      "desc": "Effluent Tank",
-      "status": "booked",
-      "type": "7.5t Transport Collection",
-      "price": 100.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 100.0
-     }
-    ],
-    "notes": "collection of holding tank    onsite will load you",
-    "destack": "",
-    "status": "booked",
-    "bigchange_ids": [
-     206283108
-    ],
-    "refs": [
-     "AES/67051"
-    ],
-    "pc_key": "FY67BY",
-    "miles": 40
    },
    {
     "id": "bc-205649105",
