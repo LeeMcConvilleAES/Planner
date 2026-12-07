@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T12:03:03",
+ "generated_at": "2026-12-07T12:05:11",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -16911,7 +16911,8 @@
     "address": "OFF PINFOLD LANE , Manchester, M90 5BF",
     "order_number": "01-003732",
     "units": {
-     "32ft": 6
+     "32ft": 6,
+     "10ft store": 1
     },
     "loads": [
      {
@@ -16979,18 +16980,30 @@
       "est_price": null,
       "price_source": "invoice",
       "last_price": 220.0
+     },
+     {
+      "bigchange_id": 206411226,
+      "ref": "AES/67204",
+      "desc": "10ft store",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
      }
     ],
-    "notes": "DELIVERY OF 32FT / deliver 32ft",
+    "notes": "DELIVERY OF 32FT / deliver 32ft / deliver 10ft store",
     "destack": "",
-    "status": "complete",
+    "status": "booked",
     "bigchange_ids": [
      206394577,
      206409696,
      206409852,
      206410044,
      206410231,
-     206410400
+     206410400,
+     206411226
     ],
     "refs": [
      "AES/67159",
@@ -16998,7 +17011,8 @@
      "AES/67197",
      "AES/67198",
      "AES/67199",
-     "AES/67200"
+     "AES/67200",
+     "AES/67204"
     ],
     "pc_key": "M905BF",
     "miles": 19
@@ -17227,7 +17241,7 @@
     "order_number": "01-003732",
     "units": {
      "2+1 toilet": 2,
-     "10ft store": 2
+     "10ft store": 1
     },
     "loads": [
      {
@@ -17262,17 +17276,6 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 220.0
-     },
-     {
-      "bigchange_id": 206411226,
-      "ref": "AES/67204",
-      "desc": "10ft store",
-      "status": "booked",
-      "type": "0-25m Hiab Delivery",
-      "price": 220.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 220.0
      }
     ],
     "notes": "deliver 2+1 tank steps ibc / deliver 10ft store",
@@ -17281,14 +17284,12 @@
     "bigchange_ids": [
      206410832,
      206411043,
-     206411140,
-     206411226
+     206411140
     ],
     "refs": [
      "AES/67201",
      "AES/67202",
-     "AES/67203",
-     "AES/67204"
+     "AES/67203"
     ],
     "pc_key": "M905BF",
     "miles": 19
