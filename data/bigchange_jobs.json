@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T10:01:21",
+ "generated_at": "2026-12-07T10:03:27",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -17199,7 +17199,7 @@
       "bigchange_id": 206677144,
       "ref": "",
       "desc": "chemical toilet",
-      "status": "live",
+      "status": "complete",
       "type": "Toilet Collection",
       "price": null,
       "est_price": null,
@@ -17208,7 +17208,7 @@
     ],
     "notes": "collection of chemical toilet",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      206677144
     ],
