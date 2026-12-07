@@ -1,10 +1,10 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-04T17:23:10",
+ "generated_at": "2026-12-07T00:28:26",
  "window": [
-  "2026-09-07",
-  "2026-11-30"
+  "2026-09-14",
+  "2026-12-07"
  ],
  "drivers": {
   "AU": "Alan Unsworth",
@@ -14,48 +14,6 @@
   "SE": "Stephen Ennion"
  },
  "weeks": {
-  "2026-09-07": {
-   "AU": {
-    "jobs": 15,
-    "booked": 15,
-    "charged": 440.0,
-    "invoiced": 15,
-    "unpriced": 0,
-    "miles": 656.0
-   },
-   "JM": {
-    "jobs": 46,
-    "booked": 49,
-    "charged": 3381.7,
-    "invoiced": 46,
-    "unpriced": 0,
-    "miles": 730.0
-   },
-   "JP": {
-    "jobs": 0,
-    "booked": 4,
-    "charged": 0.0,
-    "invoiced": 0,
-    "unpriced": 0,
-    "miles": 0
-   },
-   "SB": {
-    "jobs": 55,
-    "booked": 55,
-    "charged": 2121.0,
-    "invoiced": 55,
-    "unpriced": 0,
-    "miles": 999.0
-   },
-   "SE": {
-    "jobs": 48,
-    "booked": 48,
-    "charged": 1376.0,
-    "invoiced": 48,
-    "unpriced": 0,
-    "miles": 911.0
-   }
-  },
   "2026-09-14": {
    "AU": {
     "jobs": 16,
@@ -511,17 +469,58 @@
     "unpriced": 0,
     "miles": 1061.0
    }
+  },
+  "2026-12-07": {
+   "AU": {
+    "jobs": 0,
+    "booked": 5,
+    "charged": 0.0,
+    "invoiced": 0,
+    "unpriced": 0,
+    "miles": 0
+   },
+   "JM": {
+    "jobs": 0,
+    "booked": 16,
+    "charged": 0.0,
+    "invoiced": 0,
+    "unpriced": 0,
+    "miles": 0
+   },
+   "JP": {
+    "jobs": 0,
+    "booked": 81,
+    "charged": 0.0,
+    "invoiced": 0,
+    "unpriced": 0,
+    "miles": 0
+   },
+   "SB": {
+    "jobs": 0,
+    "booked": 69,
+    "charged": 0.0,
+    "invoiced": 0,
+    "unpriced": 0,
+    "miles": 0
+   },
+   "SE": {
+    "jobs": 0,
+    "booked": 40,
+    "charged": 0.0,
+    "invoiced": 0,
+    "unpriced": 0,
+    "miles": 0
+   }
   }
  },
  "skipped": {
-  "transport_or_stack": 738,
+  "transport_or_stack": 731,
   "cancelled": 0,
   "unallocated": 6,
   "unknown_driver": {
-   "kirt seddon": 186,
-   "wasteline": 152,
-   "universal tankers": 11,
-   "rob sawyer": 152,
+   "kirt seddon": 174,
+   "rob sawyer": 149,
+   "wasteline": 139,
    "darren fishwick": 4,
    "paul atkinson": 1,
    "rob brown": 1,
