@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T08:27:14",
+ "generated_at": "2026-12-07T08:29:30",
  "window": [
   "2026-08-09",
   "2027-04-01"
@@ -16835,6 +16835,74 @@
   ],
   "2026-12-07": [
    {
+    "id": "bc-206408127",
+    "type": "Delivery",
+    "col": "del",
+    "customer": "a connolly limited",
+    "postcode": "M46 9NG",
+    "address": "car park Windermere Avenue, Atherton, M46 9NG",
+    "order_number": "01-003758",
+    "units": {
+     "swap of chemical toilet": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206408127,
+      "ref": "",
+      "desc": "swap of chemical toilet",
+      "status": "booked",
+      "type": "Toilet Delivery",
+      "price": 25.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 25.0
+     }
+    ],
+    "notes": "swap of chemical toilet",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206408127
+    ],
+    "refs": [],
+    "pc_key": "M469NG",
+    "miles": 2
+   },
+   {
+    "id": "bc-206408754",
+    "type": "Delivery",
+    "col": "del",
+    "customer": "Miss J Priestner",
+    "postcode": "WA4 6TR",
+    "address": "BELL HOUSE LN -  HIGHER WALTON , CASTLE VIEW , WARRINGTON , WA4 6TR",
+    "order_number": "01-003757",
+    "units": {
+     "swap of a chemical toilet": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206408754,
+      "ref": "",
+      "desc": "swap of a chemical toilet",
+      "status": "booked",
+      "type": "Toilet Delivery",
+      "price": 25.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 25.0
+     }
+    ],
+    "notes": "swap of a chemical toilet",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206408754
+    ],
+    "refs": [],
+    "pc_key": "WA46TR",
+    "miles": 16
+   },
+   {
     "id": "bc-206413770",
     "type": "Delivery",
     "col": "del",
@@ -16901,7 +16969,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      },
      {
@@ -16923,7 +16991,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      },
      {
@@ -17116,6 +17184,39 @@
     "miles": 18
    },
    {
+    "id": "bc-206677144",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Parklands Services",
+    "postcode": "M27 0GD",
+    "address": "6 Galloway Road, Swinton, M27 0GD",
+    "order_number": "01-003042",
+    "units": {
+     "chemical toilet": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206677144,
+      "ref": "",
+      "desc": "chemical toilet",
+      "status": "booked",
+      "type": "Toilet Collection",
+      "price": null,
+      "est_price": null,
+      "price_source": null
+     }
+    ],
+    "notes": "collection of chemical toilet",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206677144
+    ],
+    "refs": [],
+    "pc_key": "M270GD",
+    "miles": 7
+   },
+   {
     "id": "bc-206679701",
     "type": "Collection",
     "col": "col",
@@ -17151,74 +17252,6 @@
    }
   ],
   "2026-12-08": [
-   {
-    "id": "bc-206408127",
-    "type": "Delivery",
-    "col": "del",
-    "customer": "a connolly limited",
-    "postcode": "M46 9NG",
-    "address": "car park Windermere Avenue, Atherton, M46 9NG",
-    "order_number": "01-003758",
-    "units": {
-     "swap of chemical toilet": 1
-    },
-    "loads": [
-     {
-      "bigchange_id": 206408127,
-      "ref": "",
-      "desc": "swap of chemical toilet",
-      "status": "booked",
-      "type": "Toilet Delivery",
-      "price": 25.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 25.0
-     }
-    ],
-    "notes": "swap of chemical toilet",
-    "destack": "",
-    "status": "booked",
-    "bigchange_ids": [
-     206408127
-    ],
-    "refs": [],
-    "pc_key": "M469NG",
-    "miles": 2
-   },
-   {
-    "id": "bc-206408754",
-    "type": "Delivery",
-    "col": "del",
-    "customer": "Miss J Priestner",
-    "postcode": "WA4 6TR",
-    "address": "BELL HOUSE LN -  HIGHER WALTON , CASTLE VIEW , WARRINGTON , WA4 6TR",
-    "order_number": "01-003757",
-    "units": {
-     "swap of a chemical toilet": 1
-    },
-    "loads": [
-     {
-      "bigchange_id": 206408754,
-      "ref": "",
-      "desc": "swap of a chemical toilet",
-      "status": "booked",
-      "type": "Toilet Delivery",
-      "price": 25.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 25.0
-     }
-    ],
-    "notes": "swap of a chemical toilet",
-    "destack": "",
-    "status": "booked",
-    "bigchange_ids": [
-     206408754
-    ],
-    "refs": [],
-    "pc_key": "WA46TR",
-    "miles": 16
-   },
    {
     "id": "bc-206410832",
     "type": "Delivery",
@@ -17451,39 +17484,6 @@
     ],
     "pc_key": "L119DX",
     "miles": 21
-   },
-   {
-    "id": "bc-206677144",
-    "type": "Collection",
-    "col": "col",
-    "customer": "Parklands Services",
-    "postcode": "M27 0GD",
-    "address": "6 Galloway Road, Swinton, M27 0GD",
-    "order_number": "01-003042",
-    "units": {
-     "chemical toilet": 1
-    },
-    "loads": [
-     {
-      "bigchange_id": 206677144,
-      "ref": "",
-      "desc": "chemical toilet",
-      "status": "booked",
-      "type": "Toilet Collection",
-      "price": null,
-      "est_price": null,
-      "price_source": null
-     }
-    ],
-    "notes": "collection of chemical toilet",
-    "destack": "",
-    "status": "booked",
-    "bigchange_ids": [
-     206677144
-    ],
-    "refs": [],
-    "pc_key": "M270GD",
-    "miles": 7
    },
    {
     "id": "bc-206090928",
