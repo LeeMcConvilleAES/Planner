@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T15:38:57",
+ "generated_at": "2026-12-08T17:44:09",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17358,7 +17358,7 @@
       "type": "Hiab Delivery",
       "price": 350.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 350.0
      }
     ],
@@ -17587,7 +17587,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 265.0
      }
     ],
@@ -18843,9 +18843,10 @@
       "desc": "32ft",
       "status": "booked",
       "type": "0-25m Hiab Delivery",
-      "price": null,
+      "price": 220.0,
       "est_price": null,
-      "price_source": null
+      "price_source": "job",
+      "last_price": 220.0
      },
      {
       "bigchange_id": 206827775,
