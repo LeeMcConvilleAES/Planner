@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T11:31:25",
+ "generated_at": "2026-12-08T11:33:25",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17296,7 +17296,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      },
      {
@@ -17307,7 +17307,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      },
      {
@@ -17318,7 +17318,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      }
     ],
@@ -17405,7 +17405,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 265.0
      }
     ],
@@ -17478,7 +17478,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      }
     ],
@@ -18783,7 +18783,8 @@
     "address": "Main Carpark , Winwick, WA2 8RZ",
     "order_number": "01-003147",
     "units": {
-     "32ft": 3
+     "32ft": 3,
+     "20ft": 1
     },
     "loads": [
      {
@@ -18817,20 +18818,33 @@
       "price": null,
       "est_price": null,
       "price_source": null
+     },
+     {
+      "bigchange_id": 206827775,
+      "ref": "AES/67626",
+      "desc": "20ft",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
      }
     ],
-    "notes": "delivery of 32ft unit",
+    "notes": "delivery of 32ft unit / delivery 20ft",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
      206827236,
      206827347,
-     206827427
+     206827427,
+     206827775
     ],
     "refs": [
      "AES/67623",
      "AES/67624",
-     "AES/67625"
+     "AES/67625",
+     "AES/67626"
     ],
     "pc_key": "WA28RZ",
     "miles": 12
