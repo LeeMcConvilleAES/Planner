@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T11:04:47",
+ "generated_at": "2026-12-08T11:06:53",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17255,7 +17255,7 @@
       "bigchange_id": 206465812,
       "ref": "AES/67231",
       "desc": "Generator",
-      "status": "booked",
+      "status": "live",
       "type": "Hiab Delivery",
       "price": 300.0,
       "est_price": null,
@@ -17265,7 +17265,7 @@
     ],
     "notes": "Delivery 2 x 200kva generators  1000 ltr tank",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206465812
     ],
@@ -17422,6 +17422,41 @@
     ],
     "pc_key": "BD193PX",
     "miles": 41
+   },
+   {
+    "id": "bc-206823582",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Baxter Homes Ltd",
+    "postcode": "FY6 7BY",
+    "address": "Land Adj. 45 Tithebarn Street, Poulton-le-Fylde, FY6 7BY",
+    "order_number": "01-003796",
+    "units": {
+     "Effluent Tank": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206823582,
+      "ref": "AES/67622",
+      "desc": "Effluent Tank",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": null,
+      "est_price": null,
+      "price_source": null
+     }
+    ],
+    "notes": "collection of",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206823582
+    ],
+    "refs": [
+     "AES/67622"
+    ],
+    "pc_key": "FY67BY",
+    "miles": 40
    },
    {
     "id": "bc-206757759",
