@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T10:48:20",
+ "generated_at": "2026-12-08T11:00:37",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17257,10 +17257,10 @@
       "desc": "Generator",
       "status": "booked",
       "type": "Hiab Delivery",
-      "price": 275.0,
+      "price": 300.0,
       "est_price": null,
       "price_source": "job",
-      "last_price": 275.0
+      "last_price": 300.0
      }
     ],
     "notes": "Delivery 2 x 200kva generators  1000 ltr tank",
