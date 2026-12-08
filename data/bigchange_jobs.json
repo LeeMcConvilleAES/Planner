@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T11:33:25",
+ "generated_at": "2026-12-08T11:35:27",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -18775,7 +18775,7 @@
   ],
   "2026-12-16": [
    {
-    "id": "bc-206827236",
+    "id": "bc-206827347",
     "type": "Delivery",
     "col": "del",
     "customer": "Hss Hire Alder Root Golf Course",
@@ -18783,21 +18783,10 @@
     "address": "Main Carpark , Winwick, WA2 8RZ",
     "order_number": "01-003147",
     "units": {
-     "32ft": 3,
+     "32ft": 2,
      "20ft": 1
     },
     "loads": [
-     {
-      "bigchange_id": 206827236,
-      "ref": "AES/67623",
-      "desc": "32ft",
-      "status": "booked",
-      "type": "0-25m Hiab Delivery",
-      "price": 220.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 220.0
-     },
      {
       "bigchange_id": 206827347,
       "ref": "AES/67624",
@@ -18831,17 +18820,15 @@
       "last_price": 220.0
      }
     ],
-    "notes": "delivery of 32ft unit / delivery 20ft",
+    "notes": "delivery of 32ft / delivery 20ft",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
-     206827236,
      206827347,
      206827427,
      206827775
     ],
     "refs": [
-     "AES/67623",
      "AES/67624",
      "AES/67625",
      "AES/67626"
