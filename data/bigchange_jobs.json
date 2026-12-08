@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T13:26:48",
+ "generated_at": "2026-12-08T13:39:13",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17255,7 +17255,7 @@
       "bigchange_id": 206465812,
       "ref": "AES/67231",
       "desc": "Generator",
-      "status": "live",
+      "status": "complete",
       "type": "Hiab Delivery",
       "price": 300.0,
       "est_price": null,
@@ -17265,7 +17265,7 @@
     ],
     "notes": "Delivery 2 x 200kva generators  1000 ltr tank",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      206465812
     ],
