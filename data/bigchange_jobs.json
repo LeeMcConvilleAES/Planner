@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T11:37:33",
+ "generated_at": "2026-12-08T11:39:45",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17546,7 +17546,7 @@
       "bigchange_id": 205716621,
       "ref": "AES/66230",
       "desc": "20ft",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -17556,7 +17556,7 @@
     ],
     "notes": "collection of 20ft store",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205716621
     ],
@@ -18784,8 +18784,8 @@
     "order_number": "01-003147",
     "units": {
      "32ft": 2,
-     "20ft": 2,
-     "20ft unit": 1
+     "20ft": 3,
+     "2+1 toilet": 2
     },
     "loads": [
      {
@@ -18834,7 +18834,29 @@
      {
       "bigchange_id": 206828523,
       "ref": "AES/67628",
-      "desc": "20ft unit",
+      "desc": "20ft",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 206828674,
+      "ref": "AES/67629",
+      "desc": "2+1 toilet",
+      "status": "booked",
+      "type": "0-25m Hiab Delivery",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 206828765,
+      "ref": "AES/67630",
+      "desc": "2+1 toilet",
       "status": "booked",
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
@@ -18843,7 +18865,7 @@
       "last_price": 220.0
      }
     ],
-    "notes": "delivery of 32ft / delivery 20ft / delivery 20ft unit / delivery of 20ft unit",
+    "notes": "delivery of 32ft / delivery 20ft / delivery 20ft unit / delivery of 20ft unit / delivery 2+1 toilet tank steps ibc / deliver 2+1 toilet tank steps ibc",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
@@ -18851,14 +18873,18 @@
      206827427,
      206827775,
      206828353,
-     206828523
+     206828523,
+     206828674,
+     206828765
     ],
     "refs": [
      "AES/67624",
      "AES/67625",
      "AES/67626",
      "AES/67627",
-     "AES/67628"
+     "AES/67628",
+     "AES/67629",
+     "AES/67630"
     ],
     "pc_key": "WA28RZ",
     "miles": 12
