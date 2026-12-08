@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T11:43:57",
+ "generated_at": "2026-12-08T12:27:10",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17439,7 +17439,7 @@
       "bigchange_id": 206823582,
       "ref": "AES/67622",
       "desc": "Effluent Tank",
-      "status": "booked",
+      "status": "live",
       "type": "Hiab Collection",
       "price": null,
       "est_price": null,
@@ -17448,7 +17448,7 @@
     ],
     "notes": "collection of",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206823582
     ],
