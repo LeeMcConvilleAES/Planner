@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T11:00:37",
+ "generated_at": "2026-12-08T11:04:47",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17530,6 +17530,42 @@
     ],
     "pc_key": "L119DX",
     "miles": 21
+   },
+   {
+    "id": "bc-206823299",
+    "type": "Collection",
+    "col": "col",
+    "customer": "M GROUP",
+    "postcode": "FY4 5LB",
+    "address": "Cropper Road, Marton, FY4 5LB",
+    "order_number": "01-003795",
+    "units": {
+     "Effluent Tank": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206823299,
+      "ref": "AES/67621",
+      "desc": "Effluent Tank",
+      "status": "booked",
+      "type": "25-50 Miles Hiab Collection",
+      "price": 265.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 265.0
+     }
+    ],
+    "notes": "collection of holding tank",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206823299
+    ],
+    "refs": [
+     "AES/67621"
+    ],
+    "pc_key": "FY45LB",
+    "miles": 39
    },
    {
     "id": "bc-206090928",
