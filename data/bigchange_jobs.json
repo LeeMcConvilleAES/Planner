@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T12:49:57",
+ "generated_at": "2026-12-08T13:06:12",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17654,7 +17654,7 @@
       "bigchange_id": 206350391,
       "ref": "AES/67059",
       "desc": "mobile welfare",
-      "status": "booked",
+      "status": "live",
       "type": "7.5t Transport Collection",
       "price": 100.0,
       "est_price": null,
@@ -17664,7 +17664,7 @@
     ],
     "notes": "collection of boss unit",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206350391
     ],
