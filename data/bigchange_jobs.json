@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T08:42:17",
+ "generated_at": "2026-12-08T08:50:27",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17267,7 +17267,7 @@
       "bigchange_id": 206411043,
       "ref": "AES/67202",
       "desc": "2+1 toilet",
-      "status": "booked",
+      "status": "live",
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
@@ -17278,7 +17278,7 @@
       "bigchange_id": 206738333,
       "ref": "AES/67545",
       "desc": "extra ibcs",
-      "status": "live",
+      "status": "complete",
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
