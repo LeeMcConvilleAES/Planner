@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T09:46:19",
+ "generated_at": "2026-12-08T09:48:28",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -18044,7 +18044,7 @@
       "last_price": 275.0
      }
     ],
-    "notes": "Collect 2 x Generators CO Op Live",
+    "notes": "Collect 2 x Generators CO Op Live  100 ltr tank",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
