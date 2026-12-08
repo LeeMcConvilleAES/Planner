@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T15:36:50",
+ "generated_at": "2026-12-08T15:38:57",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17354,7 +17354,7 @@
       "bigchange_id": 205648964,
       "ref": "AES/66165",
       "desc": "32ft",
-      "status": "live",
+      "status": "complete",
       "type": "Hiab Delivery",
       "price": 350.0,
       "est_price": null,
@@ -17364,7 +17364,7 @@
     ],
     "notes": "Site Move 32ft  from PR7 6DH",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205648964
     ],
