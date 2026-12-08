@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T13:39:13",
+ "generated_at": "2026-12-08T14:16:09",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17582,7 +17582,7 @@
       "bigchange_id": 206823299,
       "ref": "AES/67621",
       "desc": "Effluent Tank",
-      "status": "booked",
+      "status": "live",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -17592,7 +17592,7 @@
     ],
     "notes": "collection of holding tank",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206823299
     ],
