@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T14:32:44",
+ "generated_at": "2026-12-08T15:07:52",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -18371,9 +18371,10 @@
       "desc": "mobile welfare",
       "status": "booked",
       "type": "7.5t Transport Collection",
-      "price": null,
+      "price": 100.0,
       "est_price": null,
-      "price_source": null
+      "price_source": "job",
+      "last_price": 100.0
      }
     ],
     "notes": "collection of boss unit",
