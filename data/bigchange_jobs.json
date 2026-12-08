@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T11:39:45",
+ "generated_at": "2026-12-08T11:43:57",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17510,7 +17510,7 @@
       "bigchange_id": 205649105,
       "ref": "AES/66166",
       "desc": "20ft",
-      "status": "live",
+      "status": "complete",
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
@@ -17520,7 +17520,7 @@
     ],
     "notes": "collection of a 20ft office",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      205649105
     ],
