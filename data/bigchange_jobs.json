@@ -1,10 +1,10 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-07T22:45:00",
+ "generated_at": "2026-12-08T00:00:01",
  "window": [
-  "2026-08-09",
-  "2027-04-01"
+  "2026-08-10",
+  "2027-04-02"
  ],
  "jobs": {
   "2026-09-12": [
@@ -15031,6 +15031,7 @@
     "refs": [
      "AES/66073"
     ],
+    "archived": true,
     "pc_key": "LS159AD",
     "miles": 56
    },
@@ -15081,6 +15082,7 @@
      "AES/65913",
      "AES/65914"
     ],
+    "archived": true,
     "pc_key": "M314LW",
     "miles": 16
    },
@@ -15117,6 +15119,7 @@
     "refs": [
      "AES/66599"
     ],
+    "archived": true,
     "pc_key": "WA46BQ",
     "miles": 15
    },
@@ -15189,22 +15192,11 @@
       "est_price": null,
       "price_source": "invoice",
       "last_price": 265.0
-     },
-     {
-      "bigchange_id": 205047108,
-      "ref": "AES/65671",
-      "desc": "stairs c/w landing",
-      "status": "booked",
-      "type": "25-50 Miles Hiab Collection",
-      "price": 365.0,
-      "est_price": null,
-      "price_source": "job",
-      "last_price": 365.0
      }
     ],
     "notes": "collection of 20ft store / collection 20ft store / collection of 24ft unit / collection of 32ft unit / collection of x2 ibc x1 tank  staircase x 2 water barrel",
     "destack": "",
-    "status": "booked",
+    "status": "complete",
     "bigchange_ids": [
      205045853,
      205045935,
@@ -15221,6 +15213,7 @@
      "AES/65670",
      "AES/65671"
     ],
+    "archived": true,
     "pc_key": "FY45LB",
     "miles": 39
    },
@@ -15257,6 +15250,7 @@
     "refs": [
      "AES/61056"
     ],
+    "archived": true,
     "pc_key": "LS296AR",
     "miles": 54
    },
@@ -15293,6 +15287,7 @@
     "refs": [
      "AES/66085"
     ],
+    "archived": true,
     "pc_key": "WN88NP",
     "miles": 21
    }
