@@ -3187,12 +3187,6 @@
    "run": 1,
    "seq": 1
   },
-  "205714744": {
-   "day": "2026-12-14",
-   "driver": "RB",
-   "run": 2,
-   "seq": 1
-  },
   "205714821": {
    "day": "2026-12-14",
    "driver": "CR",
@@ -4178,38 +4172,6 @@
   }
  },
  "dismissed_matches": [],
- "movement_orders": {
-  "bc-206394577": {
-   "done_on": "2026-12-04"
-  },
-  "bc-205648964": {
-   "done_on": "2026-12-04"
-  },
-  "bc-206442224": {
-   "done_on": "2026-12-04"
-  },
-  "bc-205653643": {
-   "done_on": "2026-12-07"
-  },
-  "bc-204954136": {
-   "done_on": "2026-12-07"
-  },
-  "bc-205045853": {
-   "done_on": "2026-12-07"
-  },
-  "bc-206686850": {
-   "done_on": "2026-12-07"
-  },
-  "bc-206758317": {
-   "done_on": "2026-12-07"
-  },
-  "bc-206757699": {
-   "done_on": "2026-12-07"
-  },
-  "bc-206757759": {
-   "done_on": "2026-12-08"
-  }
- },
  "card_notes": {
   "bc-200296895": "enquiry: BOSS UNIT",
   "bc-200288866": "Not in Big Change. / enquiry: 10FT STORE",
@@ -4279,6 +4241,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-08T11:17:50+00:00",
+ "updated_at": "2026-12-08T11:22:20+00:00",
  "updated_by": "office"
 }
