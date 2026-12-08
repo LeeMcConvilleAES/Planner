@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T09:48:28",
+ "generated_at": "2026-12-08T10:15:10",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -18038,10 +18038,10 @@
       "desc": "Generator",
       "status": "booked",
       "type": "Hiab Collection",
-      "price": 275.0,
+      "price": 300.0,
       "est_price": null,
       "price_source": "job",
-      "last_price": 275.0
+      "last_price": 300.0
      }
     ],
     "notes": "Collect 2 x Generators CO Op Live  100 ltr tank",
