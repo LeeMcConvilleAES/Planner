@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T10:15:10",
+ "generated_at": "2026-12-08T10:31:52",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17439,7 +17439,7 @@
       "bigchange_id": 206757699,
       "ref": "AES/67564",
       "desc": "32ft",
-      "status": "booked",
+      "status": "live",
       "type": "0-25miles Hiab Collection",
       "price": 220.0,
       "est_price": null,
@@ -17460,7 +17460,7 @@
     ],
     "notes": "collection 32ft / collection of 32ft",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206757699,
      206757759
