@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T14:16:09",
+ "generated_at": "2026-12-08T14:32:44",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -17259,7 +17259,7 @@
       "type": "Hiab Delivery",
       "price": 300.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 300.0
      }
     ],
@@ -17441,9 +17441,10 @@
       "desc": "Effluent Tank",
       "status": "complete",
       "type": "Hiab Collection",
-      "price": null,
+      "price": 100.0,
       "est_price": null,
-      "price_source": null
+      "price_source": "invoice",
+      "last_price": 100.0
      }
     ],
     "notes": "collection of",
@@ -17514,7 +17515,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 265.0
      }
     ],
@@ -17550,7 +17551,7 @@
       "type": "25-50 Miles Hiab Collection",
       "price": 265.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 265.0
      }
     ],
@@ -17622,7 +17623,7 @@
       "type": "7.5t Transport Collection",
       "price": 100.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 100.0
      }
     ],
