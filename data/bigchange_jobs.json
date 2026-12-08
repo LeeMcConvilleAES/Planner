@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T09:02:48",
+ "generated_at": "2026-12-08T09:06:54",
  "window": [
   "2026-08-10",
   "2027-04-02"
@@ -18257,6 +18257,41 @@
     ],
     "pc_key": "BL52NW",
     "miles": 4
+   },
+   {
+    "id": "bc-206805278",
+    "type": "Collection",
+    "col": "col",
+    "customer": "A Connolly Ltd",
+    "postcode": "BD19 3PX",
+    "address": "High Street, Cleckheaton, BD19 3PX",
+    "order_number": "01-003793",
+    "units": {
+     "mobile welfare": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 206805278,
+      "ref": "AES/67618",
+      "desc": "mobile welfare",
+      "status": "booked",
+      "type": "7.5t Transport Collection",
+      "price": null,
+      "est_price": null,
+      "price_source": null
+     }
+    ],
+    "notes": "collection of boss unit",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     206805278
+    ],
+    "refs": [
+     "AES/67618"
+    ],
+    "pc_key": "BD193PX",
+    "miles": 41
    },
    {
     "id": "bc-206686850",
