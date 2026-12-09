@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T08:41:33",
+ "generated_at": "2026-12-09T09:20:45",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -17791,7 +17791,7 @@
       "bigchange_id": 206419590,
       "ref": "AES/67215",
       "desc": "all units",
-      "status": "booked",
+      "status": "live",
       "type": "Hiab Delivery",
       "price": 220.0,
       "est_price": null,
