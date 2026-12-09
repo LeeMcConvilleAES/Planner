@@ -1,5 +1,15 @@
 """AES Transport Planner
-Version 5.3
+Version 5.4
+
+5.4: the planner showed no jobs at all (Nathan, 09/12/2026).
+  Ken's feed, data/bigchange_jobs.json, grew past 1 MB at about 16:38 on
+  09/12/2026 when its road distance matrix took 526 new postcode pairs.
+  GitHub's contents API sends no content for a file over 1 MB, so the page
+  read an empty feed: 0 jobs every week, and every planned run listed as
+  "Dropped from Big Change". _shared_read now asks GitHub for the raw file
+  whenever the contents API answers without the content (works to 100 MB),
+  and keeps the sha from the first answer. Nothing in planner.json was
+  touched.
 
 5.3: Lee's changes of 25/11/2026.
   * Every job with a 32ft unit shows MOVEMENT ORDER DONE / NOT DONE on its
@@ -223,7 +233,7 @@ import requests
 import streamlit as st
 import streamlit.components.v1 as components
 
-VERSION = "5.3"
+VERSION = "5.4"
 HERE = Path(__file__).resolve().parent
 FEED_PATH = "data/bigchange_jobs.json"
 PLANNER_PATH = "data/planner.json"
@@ -330,7 +340,16 @@ def _shared_read(repo, branch, path):
         return None, None
     r.raise_for_status()
     body = r.json()
-    raw = base64.b64decode(body.get("content") or "").decode("utf-8")
+    if body.get("content") or not body.get("size"):
+        raw = base64.b64decode(body.get("content") or "").decode("utf-8")
+    else:
+        # 5.4: over 1 MB the contents API leaves content empty (encoding "none"); fetch the raw file
+        h = dict(gh_headers())
+        h["Accept"] = "application/vnd.github.raw+json"
+        rr = requests.get(f"https://api.github.com/repos/{repo}/contents/{path}",
+                          params={"ref": branch}, headers=h, timeout=60)
+        rr.raise_for_status()
+        raw = rr.content.decode("utf-8")
     return json.loads(raw) if raw.strip() else None, body.get("sha")
 
 
