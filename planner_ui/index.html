@@ -426,7 +426,7 @@ function build(args){
     (q.items || []).forEach(function(t, i){ lid++; var l = { id:'enq:' + q.id + ':' + i, desc:t, ref:'', state:'enquiry', driver:'', run:null, seq:lid, movedFrom:'', job:j, idx:i }; j.loads.push(l); LOADS[l.id] = l; });
     JOBS.push(j);
   });
-  DROPPED = Object.keys(runs).filter(function(bid){ return !seen[bid]; }).map(function(bid){ return { bid:bid, entry:runs[bid] }; });
+  DROPPED = args.feed_down ? [] : Object.keys(runs).filter(function(bid){ return !seen[bid]; }).map(function(bid){ return { bid:bid, entry:runs[bid] }; });
   S.caps = (P.capacity || []).slice();
   S.hols = (P.holidays || []).map(function(h){ return { id:h.id, drv:h.driver, from:h.from, to:h.to }; });
   S.mo = Object.assign({}, P.movement_orders || {});

@@ -1,5 +1,13 @@
 """AES Transport Planner
-Version 5.4
+Version 5.5
+
+5.5: when Ken's feed cannot be read the planner says so and locks editing
+(Nathan, 09/12/2026). If data/bigchange_jobs.json is missing, empty,
+unreadable or has no jobs in it, the page shows a red banner ("Cannot read
+Ken's Big Change feed") instead of a quiet empty diary, the "Dropped from
+Big Change" lists are not shown (every run would look dropped), Team Edit
+is switched off and the server refuses any save until the feed reads again.
+Viewing still works. Nothing changes when the feed is fine.
 
 5.4: the planner showed no jobs at all (Nathan, 09/12/2026).
   Ken's feed, data/bigchange_jobs.json, grew past 1 MB at about 16:38 on
@@ -233,7 +241,7 @@ import requests
 import streamlit as st
 import streamlit.components.v1 as components
 
-VERSION = "5.4"
+VERSION = "5.5"
 HERE = Path(__file__).resolve().parent
 FEED_PATH = "data/bigchange_jobs.json"
 PLANNER_PATH = "data/planner.json"
@@ -694,6 +702,12 @@ if ss["md_unlocked"]:
         service_study = None
 if load_error:
     st.error(f"Could not read the planner data: {load_error}. Showing the last copy this browser had; nothing will be saved until it clears.")
+# 5.5: no readable feed means no jobs on screen; say so and lock editing rather than show an empty diary
+feed_down = bool(load_error) or not (isinstance(feed, dict) and isinstance(feed.get("jobs"), dict) and feed.get("jobs"))
+if feed_down and not load_error:
+    st.error("Cannot read Ken's Big Change feed (data/bigchange_jobs.json), so the planner is showing no jobs. "
+             "The jobs are not gone, the page just cannot see them. Team Edit is locked and nothing will be saved "
+             "until it reads again. Please tell Nathan.")
 planner = apply_roster(planner)
 ss["planner_cache"] = planner
 
@@ -706,7 +720,7 @@ elif ss["last_written"]:
     notice = f"Saved {ss['last_written']:%H:%M:%S}"
 
 _planner_ui = components.declare_component("aes_planner", path=str(HERE / "planner_ui"))
-args = {"feed": feed or {}, "planner": planner, "can_edit": ss["unlocked"],
+args = {"feed": feed or {}, "planner": planner, "can_edit": ss["unlocked"] and not feed_down, "feed_down": feed_down,
         "today": now_uk().date().isoformat(), "version": VERSION,
         "server_rev": ss["last_seen_rev"], "notice": notice, "notice_kind": notice_kind,
         "checked_min": checked_min, "late_after": late_after, "costs": costs, "md_unlocked": ss["md_unlocked"], "md_error": ss["md_error"], "md_has_pin": bool(MD_PIN), "service_study": service_study}
@@ -732,6 +746,8 @@ if value and isinstance(value, dict) and value.get("rev", 0) > ss["last_seen_rev
 if value and isinstance(value, dict) and value.get("rev", 0) > ss["last_seen_rev"] and value.get("planner"):
     if not ss["unlocked"]:
         ss["write_error"] = "That change was not saved: editing is locked."
+    elif feed_down:                                              # 5.5
+        ss["write_error"] = "That change was not saved: Ken's Big Change feed cannot be read, so editing is locked."
     else:
         new = value["planner"]
         for k, v in empty_planner().items():
