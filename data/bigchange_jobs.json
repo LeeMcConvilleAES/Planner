@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T11:28:40",
+ "generated_at": "2026-12-09T11:34:45",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -16480,10 +16480,10 @@
       "desc": "32ft",
       "status": "complete",
       "type": "25-50m Hiab Delivery",
-      "price": 265.0,
+      "price": 490.0,
       "est_price": null,
       "price_source": "invoice",
-      "last_price": 265.0
+      "last_price": 490.0
      },
      {
       "bigchange_id": 205640239,
@@ -16502,10 +16502,10 @@
       "desc": "3+1 toilet",
       "status": "complete",
       "type": "25-50m Hiab Delivery",
-      "price": 265.0,
+      "price": 490.0,
       "est_price": null,
       "price_source": "invoice",
-      "last_price": 265.0
+      "last_price": 490.0
      },
      {
       "bigchange_id": 205640583,
@@ -16591,10 +16591,10 @@
       "desc": "24ft",
       "status": "complete",
       "type": "25-50 Miles Hiab Collection",
-      "price": 265.0,
+      "price": 790.0,
       "est_price": null,
       "price_source": "invoice",
-      "last_price": 265.0
+      "last_price": 790.0
      }
     ],
     "notes": "collection of 24ft reactive unit",
@@ -17708,7 +17708,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      },
      {
@@ -17730,7 +17730,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      },
      {
@@ -17741,7 +17741,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      }
     ],
