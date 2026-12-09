@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T08:29:10",
+ "generated_at": "2026-12-09T08:35:24",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -17719,7 +17719,7 @@
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
-      "price_source": "job",
+      "price_source": "invoice",
       "last_price": 220.0
      },
      {
