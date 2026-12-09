@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T16:27:22",
+ "generated_at": "2026-12-09T16:35:44",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -17976,6 +17976,42 @@
     ],
     "pc_key": "BD59JW",
     "miles": 44
+   },
+   {
+    "id": "bc-207067640",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Botany Bay Business Park",
+    "postcode": "PR6 8FJ",
+    "address": "High Bank, Heapey, PR6 8FJ",
+    "order_number": "01-003814",
+    "units": {
+     "20ft": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 207067640,
+      "ref": "AES/67771",
+      "desc": "20ft",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     }
+    ],
+    "notes": "collection of 20ft  on same site botany bay",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     207067640
+    ],
+    "refs": [
+     "AES/67771"
+    ],
+    "pc_key": "PR68FJ",
+    "miles": 18
    },
    {
     "id": "bc-204013252",
