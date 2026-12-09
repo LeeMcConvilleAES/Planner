@@ -1,10 +1,10 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-08T17:44:09",
+ "generated_at": "2026-12-09T00:00:02",
  "window": [
-  "2026-08-10",
-  "2027-04-02"
+  "2026-08-11",
+  "2027-04-03"
  ],
  "jobs": {
   "2026-09-12": [
@@ -15340,6 +15340,7 @@
      "AES/65664",
      "AES/65665"
     ],
+    "archived": true,
     "pc_key": "WN72XG",
     "miles": 3
    },
@@ -15374,6 +15375,7 @@
      206064834
     ],
     "refs": [],
+    "archived": true,
     "pc_key": "PR74RP",
     "miles": 11
    },
@@ -15408,6 +15410,7 @@
      206009606
     ],
     "refs": [],
+    "archived": true,
     "pc_key": "WA32QD",
     "miles": 8
    },
@@ -15442,6 +15445,7 @@
      206086511
     ],
     "refs": [],
+    "archived": true,
     "pc_key": "WN87DA",
     "miles": 23
    },
@@ -15478,6 +15482,7 @@
     "refs": [
      "AES/65798"
     ],
+    "archived": true,
     "pc_key": "FY67BY",
     "miles": 40
    },
@@ -15527,6 +15532,7 @@
      "AES/66980",
      "AES/66981"
     ],
+    "archived": true,
     "pc_key": "L337SG",
     "miles": 21
    },
@@ -15591,6 +15597,7 @@
      "AES/65571",
      "AES/65572"
     ],
+    "archived": true,
     "pc_key": "FY55EE",
     "miles": 41
    },
@@ -15627,6 +15634,7 @@
     "refs": [
      "AES/66038"
     ],
+    "archived": true,
     "pc_key": "CH623QX",
     "miles": 42
    },
@@ -15676,6 +15684,7 @@
      "AES/65657",
      "AES/65658"
     ],
+    "archived": true,
     "pc_key": "M231EQ",
     "miles": 17
    },
@@ -15712,6 +15721,7 @@
     "refs": [
      "AES/66865"
     ],
+    "archived": true,
     "pc_key": "LS296AR",
     "miles": 54
    },
@@ -15748,6 +15758,7 @@
     "refs": [
      "AES/66391"
     ],
+    "archived": true,
     "pc_key": "L300QR",
     "miles": 25
    }
@@ -17492,6 +17503,45 @@
     "refs": [
      "AES/67565"
     ],
+    "pc_key": "L337SG",
+    "miles": 21
+   },
+   {
+    "id": "bc-206757699",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Eldapoint",
+    "postcode": "L33 7SG",
+    "address": "Charley Wood Road., Knowlsley Ind. est., Liverpool, L33 7SG",
+    "order_number": "01-002746",
+    "units": {
+     "32ft": 2
+    },
+    "loads": [
+     {
+      "bigchange_id": 206757759,
+      "ref": "AES/67565",
+      "desc": "32ft",
+      "status": "complete",
+      "type": "25-50 Miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "invoice",
+      "last_price": 220.0
+     }
+    ],
+    "notes": "collection 32ft / collection of 32ft",
+    "destack": "",
+    "status": "complete",
+    "bigchange_ids": [
+     206757699,
+     206757759
+    ],
+    "refs": [
+     "AES/67564",
+     "AES/67565"
+    ],
+    "archived": true,
     "pc_key": "L337SG",
     "miles": 21
    },
