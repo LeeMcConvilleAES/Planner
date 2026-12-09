@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T15:34:24",
+ "generated_at": "2026-12-09T16:34:33",
  "window": [
   "2026-09-14",
   "2026-12-07"
@@ -473,7 +473,7 @@
   "2026-12-07": {
    "AU": {
     "jobs": 14,
-    "booked": 22,
+    "booked": 14,
     "charged": 475.0,
     "invoiced": 14,
     "unpriced": 0,
@@ -496,16 +496,16 @@
     "miles": 989.0
    },
    "SB": {
-    "jobs": 36,
-    "booked": 68,
+    "jobs": 37,
+    "booked": 69,
     "charged": 1451.0,
     "invoiced": 34,
-    "unpriced": 2,
-    "miles": 815.0
+    "unpriced": 3,
+    "miles": 826.0
    },
    "SE": {
     "jobs": 29,
-    "booked": 41,
+    "booked": 48,
     "charged": 910.0,
     "invoiced": 29,
     "unpriced": 0,
@@ -514,7 +514,7 @@
   }
  },
  "skipped": {
-  "transport_or_stack": 738,
+  "transport_or_stack": 739,
   "cancelled": 0,
   "unallocated": 3,
   "unknown_driver": {
