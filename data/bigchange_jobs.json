@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T10:46:58",
+ "generated_at": "2026-12-09T10:57:19",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -18915,7 +18915,7 @@
       "last_price": 220.0
      }
     ],
-    "notes": "delivery of 32ft / delivery 20ft / delivery 20ft unit / delivery of 20ft unit / delivery 2+1 toilet tank steps ibc / deliver 2+1 toilet tank steps ibc  x2",
+    "notes": "delivery of 32ft / delivery 20ft / delivery 20ft unit / delivery of 20ft unit / delivery 2+1 toilet tank steps ibc x2 / deliver 2+1 toilet tank steps ibc  x2",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
