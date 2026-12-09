@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T14:50:10",
+ "generated_at": "2026-12-09T14:54:20",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -19051,6 +19051,40 @@
    }
   ],
   "2026-12-17": [
+   {
+    "id": "bc-207053535",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Cooke Cabin Hire",
+    "postcode": "SK9 7AD",
+    "address": "MILLERS GATE , CONGLETON ROAD , ALDERLEY EDGE, SK9 7AD",
+    "order_number": "01-003812",
+    "units": {
+     "chemical toilet": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 207053535,
+      "ref": "",
+      "desc": "chemical toilet",
+      "status": "booked",
+      "type": "Toilet Collection",
+      "price": 25.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 25.0
+     }
+    ],
+    "notes": "collection of chemical toilet",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     207053535
+    ],
+    "refs": [],
+    "pc_key": "SK97AD",
+    "miles": 25
+   },
    {
     "id": "bc-207007615",
     "type": "Collection",
