@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T14:54:20",
+ "generated_at": "2026-12-09T14:56:28",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -19051,6 +19051,40 @@
    }
   ],
   "2026-12-17": [
+   {
+    "id": "bc-207053780",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Baxter Homes Ltd",
+    "postcode": "FY6 7BY",
+    "address": "Land Adj. 45 Tithebarn Street, Poulton-le-Fylde, FY6 7BY",
+    "order_number": "01-003810",
+    "units": {
+     "chemical toilet": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 207053780,
+      "ref": "",
+      "desc": "chemical toilet",
+      "status": "booked",
+      "type": "Toilet Collection",
+      "price": 45.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 45.0
+     }
+    ],
+    "notes": "collection of chemical toilet",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     207053780
+    ],
+    "refs": [],
+    "pc_key": "FY67BY",
+    "miles": 40
+   },
    {
     "id": "bc-207053535",
     "type": "Collection",
