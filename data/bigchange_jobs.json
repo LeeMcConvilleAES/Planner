@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T10:59:26",
+ "generated_at": "2026-12-09T11:01:31",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -19651,7 +19651,7 @@
     "address": "Main Carpark , Winwick, WA2 8RZ",
     "order_number": "01-003147",
     "units": {
-     "32ft": 1
+     "32ft": 3
     },
     "loads": [
      {
@@ -19664,16 +19664,42 @@
       "est_price": null,
       "price_source": "job",
       "last_price": 220.0
+     },
+     {
+      "bigchange_id": 207020067,
+      "ref": "AES/67751",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
+     },
+     {
+      "bigchange_id": 207020220,
+      "ref": "AES/67752",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "0-25miles Hiab Collection",
+      "price": 220.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 220.0
      }
     ],
-    "notes": "collection 32ft",
+    "notes": "collection 32ft / collection of 32ft",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
-     207019793
+     207019793,
+     207020067,
+     207020220
     ],
     "refs": [
-     "AES/67750"
+     "AES/67750",
+     "AES/67751",
+     "AES/67752"
     ],
     "pc_key": "WA28RZ",
     "miles": 12
