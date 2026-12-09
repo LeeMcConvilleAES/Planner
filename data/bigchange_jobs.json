@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T14:35:46",
+ "generated_at": "2026-12-09T14:50:10",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -18123,6 +18123,40 @@
     ],
     "pc_key": "WA37PQ",
     "miles": 15
+   },
+   {
+    "id": "bc-207052891",
+    "type": "Collection",
+    "col": "col",
+    "customer": "Wright Build",
+    "postcode": "SK17 8NZ",
+    "address": "6 Whitecross Avenue, Tideswell, SK17 8NZ",
+    "order_number": "01-003811",
+    "units": {
+     "chemical toilet": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 207052891,
+      "ref": "",
+      "desc": "chemical toilet",
+      "status": "booked",
+      "type": "Toilet Collection",
+      "price": 25.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 25.0
+     }
+    ],
+    "notes": "collection of chemical toilet",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     207052891
+    ],
+    "refs": [],
+    "pc_key": "SK178NZ",
+    "miles": 43
    }
   ],
   "2026-12-11": [
