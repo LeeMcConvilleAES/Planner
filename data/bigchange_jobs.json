@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T09:20:45",
+ "generated_at": "2026-12-09T09:41:12",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -19017,6 +19017,42 @@
    }
   ],
   "2026-12-17": [
+   {
+    "id": "bc-207007615",
+    "type": "Collection",
+    "col": "col",
+    "customer": "John wade Groundworkers  biffa waste",
+    "postcode": "LS15 9AD",
+    "address": "biffa waste skelton grange , Leeds, LS15 9AD",
+    "order_number": "01-003801",
+    "units": {
+     "mobile welfare": 1
+    },
+    "loads": [
+     {
+      "bigchange_id": 207007615,
+      "ref": "AES/67705",
+      "desc": "mobile welfare",
+      "status": "booked",
+      "type": "7.5t Transport Collection",
+      "price": 100.0,
+      "est_price": null,
+      "price_source": "job",
+      "last_price": 100.0
+     }
+    ],
+    "notes": "collection of boss unit",
+    "destack": "",
+    "status": "booked",
+    "bigchange_ids": [
+     207007615
+    ],
+    "refs": [
+     "AES/67705"
+    ],
+    "pc_key": "LS159AD",
+    "miles": 56
+   },
    {
     "id": "bc-203631511",
     "type": "Collection",
