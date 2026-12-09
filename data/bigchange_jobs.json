@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T08:27:00",
+ "generated_at": "2026-12-09T08:29:10",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -17726,7 +17726,7 @@
       "bigchange_id": 206222078,
       "ref": "AES/66990",
       "desc": "20ft",
-      "status": "live",
+      "status": "complete",
       "type": "0-25m Hiab Delivery",
       "price": 220.0,
       "est_price": null,
@@ -17747,7 +17747,7 @@
     ],
     "notes": "delivery of 20ft store",
     "destack": "",
-    "status": "live",
+    "status": "complete",
     "bigchange_ids": [
      206221871,
      206221976,
@@ -17802,7 +17802,7 @@
       "bigchange_id": 206419947,
       "ref": "AES/67216",
       "desc": "all units airside",
-      "status": "booked",
+      "status": "live",
       "type": "Hiab Delivery",
       "price": 220.0,
       "est_price": null,
@@ -17812,7 +17812,7 @@
     ],
     "notes": "MOVE ALL UNITS FROM COMPOUND TO AIRSIDE / MOVE  ALL UNITS TO AIRSIDE / MOVE  ALL UNITS AIRSIDE",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206418762,
      206419590,
