@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T09:41:12",
+ "generated_at": "2026-12-09T10:40:47",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -17842,7 +17842,7 @@
       "bigchange_id": 206568144,
       "ref": "AES/67337",
       "desc": "Generator",
-      "status": "booked",
+      "status": "live",
       "type": "Hiab Collection",
       "price": 325.0,
       "est_price": null,
@@ -17852,7 +17852,7 @@
     ],
     "notes": "Collect 20KVA Generator & Fuel Tank",
     "destack": "",
-    "status": "booked",
+    "status": "live",
     "bigchange_ids": [
      206568144
     ],
