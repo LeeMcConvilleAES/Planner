@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T11:34:04",
+ "generated_at": "2026-12-09T12:34:09",
  "window": [
   "2026-09-14",
   "2026-12-07"
@@ -472,12 +472,12 @@
   },
   "2026-12-07": {
    "AU": {
-    "jobs": 11,
+    "jobs": 12,
     "booked": 21,
     "charged": 400.0,
     "invoiced": 11,
-    "unpriced": 0,
-    "miles": 518.0
+    "unpriced": 1,
+    "miles": 557.0
    },
    "JM": {
     "jobs": 15,
@@ -504,12 +504,12 @@
     "miles": 768.0
    },
    "SE": {
-    "jobs": 26,
+    "jobs": 27,
     "booked": 41,
     "charged": 775.0,
     "invoiced": 25,
-    "unpriced": 1,
-    "miles": 667.0
+    "unpriced": 2,
+    "miles": 691.0
    }
   }
  },
@@ -522,7 +522,7 @@
    "rob sawyer": 149,
    "wasteline": 139,
    "darren fishwick": 4,
-   "paul atkinson": 1,
+   "paul atkinson": 2,
    "rob brown": 1,
    "colin rogers": 1
   },
