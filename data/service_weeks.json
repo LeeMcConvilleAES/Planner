@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T16:34:33",
+ "generated_at": "2026-12-09T17:34:38",
  "window": [
   "2026-09-14",
   "2026-12-07"
@@ -481,7 +481,7 @@
    },
    "JM": {
     "jobs": 17,
-    "booked": 17,
+    "booked": 22,
     "charged": 1325.0,
     "invoiced": 17,
     "unpriced": 0,
@@ -489,7 +489,7 @@
    },
    "JP": {
     "jobs": 36,
-    "booked": 73,
+    "booked": 70,
     "charged": 2382.0,
     "invoiced": 36,
     "unpriced": 0,
@@ -497,10 +497,10 @@
    },
    "SB": {
     "jobs": 37,
-    "booked": 69,
-    "charged": 1451.0,
-    "invoiced": 34,
-    "unpriced": 3,
+    "booked": 65,
+    "charged": 1551.0,
+    "invoiced": 36,
+    "unpriced": 1,
     "miles": 826.0
    },
    "SE": {
@@ -518,7 +518,7 @@
   "cancelled": 0,
   "unallocated": 3,
   "unknown_driver": {
-   "kirt seddon": 174,
+   "kirt seddon": 173,
    "rob sawyer": 149,
    "wasteline": 139,
    "darren fishwick": 4,
