@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-09T15:25:26",
+ "generated_at": "2026-12-09T15:27:35",
  "window": [
   "2026-08-11",
   "2027-04-03"
@@ -19907,7 +19907,7 @@
     "address": "Hull Royal Infirmary Anlaby Road, Kingston upon Hull, HU3 2JZ",
     "order_number": "01-003803",
     "units": {
-     "32ft": 1
+     "32ft": 2
     },
     "loads": [
      {
@@ -19919,16 +19919,28 @@
       "price": null,
       "est_price": null,
       "price_source": null
+     },
+     {
+      "bigchange_id": 207058917,
+      "ref": "AES/67761",
+      "desc": "32ft",
+      "status": "booked",
+      "type": "Hiab Collection",
+      "price": null,
+      "est_price": null,
+      "price_source": null
      }
     ],
-    "notes": "collection 32ft  wagon and drag",
+    "notes": "collection 32ft  wagon and drag / collection of 32ft",
     "destack": "",
     "status": "booked",
     "bigchange_ids": [
-     207058613
+     207058613,
+     207058917
     ],
     "refs": [
-     "AES/67760"
+     "AES/67760",
+     "AES/67761"
     ],
     "pc_key": "HU32JZ",
     "miles": 103
