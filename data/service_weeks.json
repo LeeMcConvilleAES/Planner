@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-10T15:51:16",
+ "generated_at": "2026-12-10T16:51:19",
  "window": [
   "2026-09-14",
   "2026-12-07"
@@ -496,12 +496,12 @@
     "miles": 1364.0
    },
    "SB": {
-    "jobs": 48,
+    "jobs": 49,
     "booked": 61,
-    "charged": 1881.0,
+    "charged": 1936.0,
     "invoiced": 47,
     "unpriced": 1,
-    "miles": 1042.0
+    "miles": 1073.0
    },
    "SE": {
     "jobs": 34,
@@ -514,11 +514,11 @@
   }
  },
  "skipped": {
-  "transport_or_stack": 739,
+  "transport_or_stack": 738,
   "cancelled": 0,
   "unallocated": 3,
   "unknown_driver": {
-   "kirt seddon": 179,
+   "kirt seddon": 180,
    "rob sawyer": 149,
    "wasteline": 139,
    "darren fishwick": 5,
