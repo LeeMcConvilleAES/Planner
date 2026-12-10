@@ -3810,6 +3810,12 @@
    "driver": "AU",
    "run": 1,
    "seq": 4
+  },
+  "207067835": {
+   "day": "2026-12-18",
+   "driver": "DF",
+   "run": 2,
+   "seq": 1
   }
  },
  "run_starts": {},
@@ -4391,6 +4397,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-10T11:19:53+00:00",
+ "updated_at": "2026-12-10T11:20:12+00:00",
  "updated_by": "office"
 }
