@@ -1,10 +1,10 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-11T17:12:29",
+ "generated_at": "2026-12-14T09:44:15",
  "window": [
-  "2026-09-14",
-  "2026-12-07"
+  "2026-09-21",
+  "2026-12-14"
  ],
  "drivers": {
   "AU": "Alan Unsworth",
@@ -14,48 +14,6 @@
   "SE": "Stephen Ennion"
  },
  "weeks": {
-  "2026-09-14": {
-   "AU": {
-    "jobs": 17,
-    "booked": 20,
-    "charged": 605.0,
-    "invoiced": 17,
-    "unpriced": 0,
-    "miles": 772.0
-   },
-   "JM": {
-    "jobs": 33,
-    "booked": 34,
-    "charged": 2280.0,
-    "invoiced": 33,
-    "unpriced": 0,
-    "miles": 753.0
-   },
-   "JP": {
-    "jobs": 80,
-    "booked": 82,
-    "charged": 5985.0,
-    "invoiced": 79,
-    "unpriced": 1,
-    "miles": 1744.0
-   },
-   "SB": {
-    "jobs": 60,
-    "booked": 63,
-    "charged": 2396.0,
-    "invoiced": 60,
-    "unpriced": 0,
-    "miles": 1113.0
-   },
-   "SE": {
-    "jobs": 28,
-    "booked": 30,
-    "charged": 890.0,
-    "invoiced": 28,
-    "unpriced": 0,
-    "miles": 638.0
-   }
-  },
   "2026-09-21": {
    "AU": {
     "jobs": 30,
@@ -511,19 +469,61 @@
     "unpriced": 0,
     "miles": 1093.0
    }
+  },
+  "2026-12-14": {
+   "AU": {
+    "jobs": 0,
+    "booked": 17,
+    "charged": 0.0,
+    "invoiced": 0,
+    "unpriced": 0,
+    "miles": 0
+   },
+   "JM": {
+    "jobs": 0,
+    "booked": 2,
+    "charged": 0.0,
+    "invoiced": 0,
+    "unpriced": 0,
+    "miles": 0
+   },
+   "JP": {
+    "jobs": 4,
+    "booked": 86,
+    "charged": 215.0,
+    "invoiced": 3,
+    "unpriced": 1,
+    "miles": 88.0
+   },
+   "SB": {
+    "jobs": 3,
+    "booked": 60,
+    "charged": 200.0,
+    "invoiced": 3,
+    "unpriced": 0,
+    "miles": 96.0
+   },
+   "SE": {
+    "jobs": 5,
+    "booked": 40,
+    "charged": 115.0,
+    "invoiced": 5,
+    "unpriced": 0,
+    "miles": 200.0
+   }
   }
  },
  "skipped": {
-  "transport_or_stack": 739,
+  "transport_or_stack": 737,
   "cancelled": 0,
-  "unallocated": 3,
+  "unallocated": 2,
   "unknown_driver": {
-   "kirt seddon": 180,
-   "rob sawyer": 149,
-   "wasteline": 139,
-   "darren fishwick": 5,
+   "wasteline": 146,
+   "kirt seddon": 208,
+   "rob sawyer": 136,
    "paul atkinson": 2,
    "rob brown": 1,
+   "darren fishwick": 4,
    "colin rogers": 1
   },
   "no_day": 0
