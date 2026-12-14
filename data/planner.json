@@ -4311,6 +4311,14 @@
    "driver": "",
    "from": "2026-12-17",
    "to": "2026-12-17"
+  },
+  {
+   "id": "v-1797255688229",
+   "reg": "FJ74 YYD",
+   "type": "PMI",
+   "driver": "",
+   "from": "2026-12-18",
+   "to": "2026-12-18"
   }
  ],
  "enquiries": [],
@@ -4511,6 +4519,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-14T13:41:14+00:00",
+ "updated_at": "2026-12-14T13:41:28+00:00",
  "updated_by": "office"
 }
