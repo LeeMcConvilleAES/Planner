@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-15T15:31:01",
+ "generated_at": "2026-12-15T16:31:02",
  "window": [
   "2026-09-21",
   "2026-12-14"
@@ -505,7 +505,7 @@
    },
    "SE": {
     "jobs": 22,
-    "booked": 41,
+    "booked": 42,
     "charged": 625.0,
     "invoiced": 22,
     "unpriced": 0,
