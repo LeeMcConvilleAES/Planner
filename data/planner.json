@@ -4341,7 +4341,23 @@
    "to": "2026-12-18"
   }
  ],
- "enquiries": [],
+ "enquiries": [
+  {
+   "id": "e-1797341689030",
+   "day": "2027-01-15",
+   "col": "col",
+   "customer": "EVENTS STRUCTURE",
+   "postcode": "CARRINGTON",
+   "po": "",
+   "items": [
+    "20FT",
+    "20FT"
+   ],
+   "notes": "COLLECT THE 2 X 20FTS FOR SATURDAY JOB AT EVENTS STRUCTURES",
+   "created_at": "2026-12-15T13:34:49",
+   "created_by": "office"
+  }
+ ],
  "conversions": {
   "e-j-cfe2675e3b": {
    "card": "bc-200296895",
@@ -4539,6 +4555,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-15T09:11:51+00:00",
+ "updated_at": "2026-12-15T13:34:50+00:00",
  "updated_by": "office"
 }
