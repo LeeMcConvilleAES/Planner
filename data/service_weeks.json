@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-15T09:47:20",
+ "generated_at": "2026-12-15T10:47:21",
  "window": [
   "2026-09-21",
   "2026-12-14"
@@ -472,12 +472,12 @@
   },
   "2026-12-14": {
    "AU": {
-    "jobs": 2,
+    "jobs": 3,
     "booked": 18,
-    "charged": 75.0,
+    "charged": 140.0,
     "invoiced": 2,
     "unpriced": 0,
-    "miles": 115.0
+    "miles": 164.0
    },
    "JM": {
     "jobs": 0,
@@ -488,38 +488,38 @@
     "miles": 0
    },
    "JP": {
-    "jobs": 23,
+    "jobs": 24,
     "booked": 85,
     "charged": 1492.0,
     "invoiced": 23,
-    "unpriced": 0,
-    "miles": 438.0
+    "unpriced": 1,
+    "miles": 463.0
    },
    "SB": {
-    "jobs": 13,
+    "jobs": 15,
     "booked": 59,
     "charged": 580.0,
     "invoiced": 13,
-    "unpriced": 0,
-    "miles": 443.0
+    "unpriced": 2,
+    "miles": 502.0
    },
    "SE": {
-    "jobs": 16,
+    "jobs": 19,
     "booked": 40,
     "charged": 500.0,
     "invoiced": 16,
-    "unpriced": 0,
-    "miles": 429.0
+    "unpriced": 3,
+    "miles": 449.0
    }
   }
  },
  "skipped": {
   "transport_or_stack": 739,
   "cancelled": 0,
-  "unallocated": 3,
+  "unallocated": 2,
   "unknown_driver": {
    "wasteline": 146,
-   "kirt seddon": 203,
+   "kirt seddon": 204,
    "rob sawyer": 136,
    "paul atkinson": 2,
    "rob brown": 1,
