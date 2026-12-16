@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-16T09:31:56",
+ "generated_at": "2026-12-16T10:32:01",
  "window": [
   "2026-09-21",
   "2026-12-14"
@@ -472,49 +472,49 @@
   },
   "2026-12-14": {
    "AU": {
-    "jobs": 9,
+    "jobs": 11,
     "booked": 18,
     "charged": 321.0,
     "invoiced": 8,
-    "unpriced": 0,
-    "miles": 392.0
+    "unpriced": 2,
+    "miles": 482.0
    },
    "JM": {
-    "jobs": 2,
+    "jobs": 4,
     "booked": 9,
     "charged": 107.0,
     "invoiced": 0,
-    "unpriced": 1,
-    "miles": 10.0
+    "unpriced": 3,
+    "miles": 37.0
    },
    "JP": {
-    "jobs": 32,
+    "jobs": 33,
     "booked": 86,
     "charged": 2142.0,
     "invoiced": 32,
-    "unpriced": 0,
-    "miles": 623.0
+    "unpriced": 1,
+    "miles": 681.0
    },
    "SB": {
-    "jobs": 26,
+    "jobs": 27,
     "booked": 60,
     "charged": 1075.0,
     "invoiced": 23,
-    "unpriced": 3,
-    "miles": 732.0
+    "unpriced": 4,
+    "miles": 743.0
    },
    "SE": {
-    "jobs": 26,
+    "jobs": 29,
     "booked": 42,
     "charged": 675.0,
     "invoiced": 22,
-    "unpriced": 3,
-    "miles": 638.0
+    "unpriced": 6,
+    "miles": 699.0
    }
   }
  },
  "skipped": {
-  "transport_or_stack": 741,
+  "transport_or_stack": 742,
   "cancelled": 0,
   "unallocated": 2,
   "unknown_driver": {
