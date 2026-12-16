@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-16T14:33:16",
+ "generated_at": "2026-12-16T15:33:25",
  "window": [
   "2026-09-21",
   "2026-12-14"
@@ -480,12 +480,12 @@
     "miles": 665.0
    },
    "JM": {
-    "jobs": 8,
+    "jobs": 9,
     "booked": 10,
     "charged": 572.0,
     "invoiced": 7,
-    "unpriced": 1,
-    "miles": 129.0
+    "unpriced": 2,
+    "miles": 139.0
    },
    "JP": {
     "jobs": 48,
@@ -496,16 +496,16 @@
     "miles": 1230.0
    },
    "SB": {
-    "jobs": 36,
+    "jobs": 40,
     "booked": 60,
     "charged": 1586.0,
     "invoiced": 36,
-    "unpriced": 0,
-    "miles": 853.0
+    "unpriced": 4,
+    "miles": 889.0
    },
    "SE": {
     "jobs": 33,
-    "booked": 42,
+    "booked": 41,
     "charged": 960.0,
     "invoiced": 33,
     "unpriced": 0,
