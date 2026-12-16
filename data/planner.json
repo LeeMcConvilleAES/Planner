@@ -2908,13 +2908,6 @@
    "run": 1,
    "seq": 1
   },
-  "205047108": {
-   "day": "2026-11-30",
-   "driver": "SUB",
-   "run": 1,
-   "seq": 3,
-   "dropped_at": "2026-12-08"
-  },
   "205099269": {
    "day": "2026-11-23",
    "driver": "RS",
@@ -3184,20 +3177,6 @@
    "driver": "CR",
    "run": 1,
    "seq": 3
-  },
-  "205653643": {
-   "day": "2026-12-17",
-   "driver": "RB",
-   "run": 1,
-   "seq": 1,
-   "dropped_at": "2026-12-08"
-  },
-  "205655312": {
-   "day": "2026-12-17",
-   "driver": "DF",
-   "run": 2,
-   "seq": 1,
-   "dropped_at": "2026-12-08"
   },
   "205714669": {
    "day": "2026-12-14",
@@ -3930,6 +3909,12 @@
    "driver": "PA",
    "run": 2,
    "seq": 1
+  },
+  "207541063": {
+   "day": "2026-12-18",
+   "driver": "RS",
+   "run": 1,
+   "seq": 3
   }
  },
  "run_starts": {},
@@ -4581,6 +4566,6 @@
    "week 2026-12-14: holiday 'Jeff Matthews' not migrated (no driver match), re-enter by hand"
   ]
  },
- "updated_at": "2026-12-15T16:16:40+00:00",
+ "updated_at": "2026-12-16T14:45:54+00:00",
  "updated_by": "office"
 }
