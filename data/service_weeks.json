@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-16T13:33:06",
+ "generated_at": "2026-12-16T14:33:16",
  "window": [
   "2026-09-21",
   "2026-12-14"
@@ -472,44 +472,44 @@
   },
   "2026-12-14": {
    "AU": {
-    "jobs": 13,
+    "jobs": 15,
     "booked": 18,
-    "charged": 447.0,
-    "invoiced": 13,
-    "unpriced": 0,
-    "miles": 576.0
+    "charged": 472.0,
+    "invoiced": 14,
+    "unpriced": 1,
+    "miles": 665.0
    },
    "JM": {
-    "jobs": 6,
-    "booked": 9,
-    "charged": 407.0,
-    "invoiced": 5,
+    "jobs": 8,
+    "booked": 10,
+    "charged": 572.0,
+    "invoiced": 7,
     "unpriced": 1,
-    "miles": 90.0
+    "miles": 129.0
    },
    "JP": {
-    "jobs": 45,
+    "jobs": 48,
     "booked": 86,
-    "charged": 2642.0,
-    "invoiced": 39,
-    "unpriced": 6,
-    "miles": 1137.0
+    "charged": 3217.0,
+    "invoiced": 47,
+    "unpriced": 1,
+    "miles": 1230.0
    },
    "SB": {
-    "jobs": 35,
+    "jobs": 36,
     "booked": 60,
-    "charged": 1415.0,
-    "invoiced": 29,
-    "unpriced": 3,
-    "miles": 844.0
+    "charged": 1586.0,
+    "invoiced": 36,
+    "unpriced": 0,
+    "miles": 853.0
    },
    "SE": {
-    "jobs": 32,
+    "jobs": 33,
     "booked": 42,
-    "charged": 845.0,
-    "invoiced": 30,
-    "unpriced": 2,
-    "miles": 768.0
+    "charged": 960.0,
+    "invoiced": 33,
+    "unpriced": 0,
+    "miles": 772.0
    }
   }
  },
@@ -519,7 +519,7 @@
   "unallocated": 2,
   "unknown_driver": {
    "wasteline": 146,
-   "kirt seddon": 202,
+   "kirt seddon": 201,
    "rob sawyer": 136,
    "paul atkinson": 2,
    "rob brown": 1,
