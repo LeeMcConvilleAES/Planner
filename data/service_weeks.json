@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-17T16:32:24",
+ "generated_at": "2026-12-17T19:32:42",
  "window": [
   "2026-09-21",
   "2026-12-14"
@@ -456,9 +456,9 @@
    "SB": {
     "jobs": 61,
     "booked": 61,
-    "charged": 2271.0,
-    "invoiced": 61,
-    "unpriced": 0,
+    "charged": 2196.0,
+    "invoiced": 60,
+    "unpriced": 1,
     "miles": 1167.0
    },
    "SE": {
