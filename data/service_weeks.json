@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "Big Change, written by Ken",
- "generated_at": "2026-12-17T13:35:15",
+ "generated_at": "2026-12-17T14:35:19",
  "window": [
   "2026-09-21",
   "2026-12-14"
@@ -488,20 +488,20 @@
     "miles": 139.0
    },
    "JP": {
-    "jobs": 64,
+    "jobs": 66,
     "booked": 87,
-    "charged": 4082.0,
-    "invoiced": 59,
-    "unpriced": 5,
-    "miles": 1669.0
+    "charged": 4463.0,
+    "invoiced": 65,
+    "unpriced": 1,
+    "miles": 1699.0
    },
    "SB": {
-    "jobs": 46,
+    "jobs": 47,
     "booked": 58,
-    "charged": 1841.0,
-    "invoiced": 45,
-    "unpriced": 1,
-    "miles": 1020.0
+    "charged": 1916.0,
+    "invoiced": 47,
+    "unpriced": 0,
+    "miles": 1024.0
    },
    "SE": {
     "jobs": 33,
@@ -514,12 +514,12 @@
   }
  },
  "skipped": {
-  "transport_or_stack": 743,
+  "transport_or_stack": 742,
   "cancelled": 0,
   "unallocated": 2,
   "unknown_driver": {
    "wasteline": 146,
-   "kirt seddon": 201,
+   "kirt seddon": 202,
    "rob sawyer": 138,
    "paul atkinson": 2,
    "rob brown": 1,
